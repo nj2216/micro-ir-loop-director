@@ -1,0 +1,396 @@
+﻿{
+  "overall_geomean": 1.2574,
+  "held_out_geomean": 1.4156016269379963,
+  "seen_geomean": 1.2043651739630996,
+  "held_out_results": [
+    {
+      "benchmark": "3mm",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.020294,
+      "laya_time": 0.004586,
+      "speedup": 4.4252,
+      "noise": 0.02,
+      "ir_delta": 374,
+      "strategies": [
+        "VF=2, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "atax",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.000251,
+      "laya_time": 0.000109,
+      "speedup": 2.3028,
+      "noise": 8.21,
+      "ir_delta": 57,
+      "strategies": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "jacobi-2d",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.004723,
+      "laya_time": 0.004743,
+      "speedup": 0.9958,
+      "noise": 0.95,
+      "ir_delta": 0,
+      "strategies": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "gemm",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.001493,
+      "laya_time": 0.001434,
+      "speedup": 1.0411,
+      "noise": 1.86,
+      "ir_delta": -82,
+      "strategies": [
+        "VF=4, IF=4, UF=8, TF=False",
+        "VF=4, IF=2, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "cholesky",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.008982,
+      "laya_time": 0.008742,
+      "speedup": 1.0275,
+      "noise": 0.29,
+      "ir_delta": -61,
+      "strategies": [
+        "VF=4, IF=2, UF=4, TF=False",
+        "VF=4, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "trisolv",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 9.2e-05,
+      "laya_time": 9.2e-05,
+      "speedup": 1.0,
+      "noise": 1.83,
+      "ir_delta": 32,
+      "strategies": [
+        "VF=4, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "heat-3d",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.006599,
+      "laya_time": 0.00643,
+      "speedup": 1.0263,
+      "noise": 15.98,
+      "ir_delta": 545,
+      "strategies": [
+        "VF=4, IF=1, UF=8, TF=False"
+      ]
+    },
+    {
+      "benchmark": "correlation",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.007524,
+      "laya_time": 0.005198,
+      "speedup": 1.4475,
+      "noise": 0.37,
+      "ir_delta": 546,
+      "strategies": [
+        "VF=4, IF=4, UF=8, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    }
+  ],
+  "seen_results": [
+    {
+      "benchmark": "bicg",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.000375,
+      "laya_time": 0.000373,
+      "speedup": 1.0054,
+      "noise": 0.45,
+      "ir_delta": 0,
+      "strategies": [
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "jacobi-1d",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 2.2e-05,
+      "laya_time": 2e-05,
+      "speedup": 1.1,
+      "noise": 68.45,
+      "ir_delta": -44,
+      "strategies": [
+        "VF=4, IF=2, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "2mm",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.012945,
+      "laya_time": 0.003192,
+      "speedup": 4.0555,
+      "noise": 0.08,
+      "ir_delta": 231,
+      "strategies": [
+        "VF=2, IF=1, UF=2, TF=False",
+        "VF=2, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "gemver",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.000418,
+      "laya_time": 0.000257,
+      "speedup": 1.6265,
+      "noise": 8.86,
+      "ir_delta": 241,
+      "strategies": [
+        "VF=4, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "gesummv",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.000148,
+      "laya_time": 0.000152,
+      "speedup": 0.9737,
+      "noise": 5.51,
+      "ir_delta": 0,
+      "strategies": [
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "symm",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.004726,
+      "laya_time": 0.003559,
+      "speedup": 1.3279,
+      "noise": 0.39,
+      "ir_delta": 157,
+      "strategies": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=2, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "syrk",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.001339,
+      "laya_time": 0.001323,
+      "speedup": 1.0121,
+      "noise": 1.65,
+      "ir_delta": 0,
+      "strategies": [
+        "VF=4, IF=4, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "syr2k",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.003174,
+      "laya_time": 0.003322,
+      "speedup": 0.9554,
+      "noise": 0.67,
+      "ir_delta": 0,
+      "strategies": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "trmm",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.003622,
+      "laya_time": 0.003497,
+      "speedup": 1.0357,
+      "noise": 0.43,
+      "ir_delta": -72,
+      "strategies": [
+        "VF=4, IF=4, UF=8, TF=False",
+        "VF=1, IF=1, UF=4, TF=False"
+      ]
+    },
+    {
+      "benchmark": "doitgen",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.003643,
+      "laya_time": 0.001548,
+      "speedup": 2.3534,
+      "noise": 0.11,
+      "ir_delta": -34,
+      "strategies": [
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=4, TF=False"
+      ]
+    },
+    {
+      "benchmark": "mvt",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.000318,
+      "laya_time": 0.000216,
+      "speedup": 1.4722,
+      "noise": 0.82,
+      "ir_delta": 190,
+      "strategies": [
+        "VF=2, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "durbin",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.000125,
+      "laya_time": 0.000118,
+      "speedup": 1.0593,
+      "noise": 6.9,
+      "ir_delta": -60,
+      "strategies": [
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "gramschmidt",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.010264,
+      "laya_time": 0.008295,
+      "speedup": 1.2374,
+      "noise": 0.16,
+      "ir_delta": 32,
+      "strategies": [
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "lu",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.017627,
+      "laya_time": 0.0175,
+      "speedup": 1.0073,
+      "noise": 10.47,
+      "ir_delta": -80,
+      "strategies": [
+        "VF=4, IF=1, UF=4, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "ludcmp",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.014566,
+      "laya_time": 0.014476,
+      "speedup": 1.0062,
+      "noise": 0.21,
+      "ir_delta": -139,
+      "strategies": [
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "fdtd-2d",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.003743,
+      "laya_time": 0.003758,
+      "speedup": 0.996,
+      "noise": 0.76,
+      "ir_delta": -194,
+      "strategies": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=2, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "seidel-2d",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.109246,
+      "laya_time": 0.109263,
+      "speedup": 0.9998,
+      "noise": 0.1,
+      "ir_delta": 0,
+      "strategies": [
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "adi",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.044831,
+      "laya_time": 0.044867,
+      "speedup": 0.9992,
+      "noise": 0.39,
+      "ir_delta": 0,
+      "strategies": [
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "deriche",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.004164,
+      "laya_time": 0.004161,
+      "speedup": 1.0007,
+      "noise": 0.41,
+      "ir_delta": 0,
+      "strategies": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=2, UF=1, TF=False",
+        "VF=2, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    },
+    {
+      "benchmark": "floyd-warshall",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.057563,
+      "laya_time": 0.058311,
+      "speedup": 0.9872,
+      "noise": 0.05,
+      "ir_delta": -49,
+      "strategies": []
+    },
+    {
+      "benchmark": "nussinov",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.011494,
+      "laya_time": 0.011511,
+      "speedup": 0.9985,
+      "noise": 0.05,
+      "ir_delta": 0,
+      "strategies": []
+    },
+    {
+      "benchmark": "covariance",
+      "scale": "MEDIUM_DATASET",
+      "base_time": 0.007945,
+      "laya_time": 0.00567,
+      "speedup": 1.4012,
+      "noise": 2.23,
+      "ir_delta": 56,
+      "strategies": [
+        "VF=4, IF=4, UF=8, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ]
+    }
+  ]
+}

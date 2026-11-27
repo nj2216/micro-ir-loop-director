@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Empirical Performance Comparison: Stock Clang -O3 vs. Fine-Tuned Laya Guided Unrolling across PolyBench}
+\label{tab:laya_results}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Benchmark} & \textbf{Base (s)} & \textbf{Laya (s)} & \textbf{Speedup} & \textbf{Noise} & \textbf{Unroll Decision} \\
+\midrule
+2mm          & 2.5537 & 2.3391 & \textbf{1.092$\times$} & $\pm$11.34\% & 4x:7 \\
+3mm          & 3.2310 & 3.3767 & 0.957$\times$ & $\pm$26.68\% & 4x:7 \\
+atax         & 0.0039 & 0.0038 & \textbf{1.016$\times$} & $\pm$1.40\% & 4x:7 \\
+bicg         & 0.0191 & 0.0181 & \textbf{1.059$\times$} & $\pm$19.26\% & 4x:4 \\
+gemm         & 0.5084 & 0.5029 & \textbf{1.011$\times$} & $\pm$0.01\% & 4x:5 \\
+jacobi-1d    & 0.0011 & 0.0011 & 0.948$\times$ & $\pm$2.92\% & 4x:4 \\
+jacobi-2d    & 2.9951 & 2.4959 & \textbf{1.200$\times$} & $\pm$27.47\% & 4x:4 \\
+\midrule
+\textbf{Geometric Mean} & — & — & \textbf{1.037$\times$} & — & — \\
+\bottomrule
+\end{tabular}
+\end{table}

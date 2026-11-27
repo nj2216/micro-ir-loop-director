@@ -1,0 +1,75 @@
+﻿{
+  "benchmark": "heat-3d",
+  "timestamp": "2026-09-30T17:12:12.667747",
+  "execution_metrics": {
+    "dataset_scale": "LARGE_DATASET",
+    "baseline_time_sec": 1.583961,
+    "laya_time_sec": 1.548776,
+    "speedup": 1.0227,
+    "measurement_noise_std_pct": 2.49,
+    "baseline_ir_instructions": 387,
+    "laya_ir_instructions": 387,
+    "ir_instruction_delta": 0,
+    "binary_size_bloat_pct": 0.0
+  },
+  "total_loops_queried": 8,
+  "unroll_summary": {},
+  "laya_interactions": [
+    {
+      "loop_query_id": 1,
+      "manifest": "Loop Topology: Innermost loop at nesting depth 3 with straight-line basic block (zero branch hazard). Register Pressure State: Header PHI nodes 1 (loop-carried live range factor). Iteration Algebra: Trip bounds 120 iterations (multiple of 120). Roofline Operational Intensity: 2 FLOPs across 16 memory bytes (0.125 FLOP/byte, Compute-Bound Matrix Multiplication). Memory Hazard State: Loop-carried cross-iteration dependence: False, 0 loads, 2 stores. Microarchitectural Cost: TTI hardware latency cost 13 cycles, scalar 64-bit precision. Native LLVM Heuristic Reference: TTI static threshold 300 cycles, Default count 1. Hardware Ceiling: Target x86-64 with 16 physical vector registers, 32KB L1 instruction cache.",
+      "decision": 1,
+      "confidence": 0.9370836615562439,
+      "applied": false
+    },
+    {
+      "loop_query_id": 2,
+      "manifest": "Loop Topology: Innermost loop at nesting depth 4 with straight-line basic block (zero branch hazard). Register Pressure State: Header PHI nodes 1 (loop-carried live range factor). Iteration Algebra: Trip bounds 118 iterations (multiple of 118). Roofline Operational Intensity: 15 FLOPs across 64 memory bytes (0.234 FLOP/byte, Memory-Bandwidth Bound). Memory Hazard State: Loop-carried cross-iteration dependence: True, 7 loads, 1 stores. Microarchitectural Cost: TTI hardware latency cost 36 cycles, scalar 64-bit precision. Native LLVM Heuristic Reference: TTI static threshold 300 cycles, Default count 1. Hardware Ceiling: Target x86-64 with 16 physical vector registers, 32KB L1 instruction cache.",
+      "decision": 1,
+      "confidence": 0.992842435836792,
+      "applied": false
+    },
+    {
+      "loop_query_id": 3,
+      "manifest": "Loop Topology: Innermost loop at nesting depth 4 with straight-line basic block (zero branch hazard). Register Pressure State: Header PHI nodes 1 (loop-carried live range factor). Iteration Algebra: Trip bounds 118 iterations (multiple of 118). Roofline Operational Intensity: 15 FLOPs across 64 memory bytes (0.234 FLOP/byte, Memory-Bandwidth Bound). Memory Hazard State: Loop-carried cross-iteration dependence: True, 7 loads, 1 stores. Microarchitectural Cost: TTI hardware latency cost 36 cycles, scalar 64-bit precision. Native LLVM Heuristic Reference: TTI static threshold 300 cycles, Default count 1. Hardware Ceiling: Target x86-64 with 16 physical vector registers, 32KB L1 instruction cache.",
+      "decision": 1,
+      "confidence": 0.992842435836792,
+      "applied": false
+    },
+    {
+      "loop_query_id": 4,
+      "manifest": "Loop Topology: Innermost loop at nesting depth 3 with divergent control-flow. Register Pressure State: Header PHI nodes 1 (loop-carried live range factor). Iteration Algebra: Trip bounds 120 iterations (multiple of 120). Roofline Operational Intensity: 0 FLOPs across 8 memory bytes (0.000 FLOP/byte, Memory-Bandwidth Bound). Memory Hazard State: Loop-carried cross-iteration dependence: False, 3 loads, 0 stores. Microarchitectural Cost: TTI hardware latency cost 21 cycles, scalar 64-bit precision. Native LLVM Heuristic Reference: TTI static threshold 300 cycles, Default count 1. Hardware Ceiling: Target x86-64 with 16 physical vector registers, 32KB L1 instruction cache.",
+      "decision": 1,
+      "confidence": 0.9483439922332764,
+      "applied": false
+    },
+    {
+      "loop_query_id": 5,
+      "manifest": "Loop Topology: Innermost loop at nesting depth 3 with straight-line basic block (zero branch hazard). Register Pressure State: Header PHI nodes 1 (loop-carried live range factor). Iteration Algebra: Trip bounds 120 iterations (multiple of 120). Roofline Operational Intensity: 2 FLOPs across 16 memory bytes (0.125 FLOP/byte, Compute-Bound Matrix Multiplication). Memory Hazard State: Loop-carried cross-iteration dependence: False, 0 loads, 2 stores. Microarchitectural Cost: TTI hardware latency cost 13 cycles, scalar 64-bit precision. Native LLVM Heuristic Reference: TTI static threshold 300 cycles, Default count 1. Hardware Ceiling: Target x86-64 with 16 physical vector registers, 32KB L1 instruction cache.",
+      "decision": 1,
+      "confidence": 0.9370836615562439,
+      "applied": false
+    },
+    {
+      "loop_query_id": 6,
+      "manifest": "Loop Topology: Innermost loop at nesting depth 4 with straight-line basic block (zero branch hazard). Register Pressure State: Header PHI nodes 1 (loop-carried live range factor). Iteration Algebra: Trip bounds 118 iterations (multiple of 118). Roofline Operational Intensity: 15 FLOPs across 64 memory bytes (0.234 FLOP/byte, Memory-Bandwidth Bound). Memory Hazard State: Loop-carried cross-iteration dependence: True, 7 loads, 1 stores. Microarchitectural Cost: TTI hardware latency cost 36 cycles, scalar 64-bit precision. Native LLVM Heuristic Reference: TTI static threshold 300 cycles, Default count 1. Hardware Ceiling: Target x86-64 with 16 physical vector registers, 32KB L1 instruction cache.",
+      "decision": 1,
+      "confidence": 0.992842435836792,
+      "applied": false
+    },
+    {
+      "loop_query_id": 7,
+      "manifest": "Loop Topology: Innermost loop at nesting depth 4 with straight-line basic block (zero branch hazard). Register Pressure State: Header PHI nodes 1 (loop-carried live range factor). Iteration Algebra: Trip bounds 118 iterations (multiple of 118). Roofline Operational Intensity: 15 FLOPs across 64 memory bytes (0.234 FLOP/byte, Memory-Bandwidth Bound). Memory Hazard State: Loop-carried cross-iteration dependence: True, 7 loads, 1 stores. Microarchitectural Cost: TTI hardware latency cost 36 cycles, scalar 64-bit precision. Native LLVM Heuristic Reference: TTI static threshold 300 cycles, Default count 1. Hardware Ceiling: Target x86-64 with 16 physical vector registers, 32KB L1 instruction cache.",
+      "decision": 1,
+      "confidence": 0.992842435836792,
+      "applied": false
+    },
+    {
+      "loop_query_id": 8,
+      "manifest": "Loop Topology: Innermost loop at nesting depth 3 with divergent control-flow. Register Pressure State: Header PHI nodes 1 (loop-carried live range factor). Iteration Algebra: Trip bounds 120 iterations (multiple of 120). Roofline Operational Intensity: 0 FLOPs across 8 memory bytes (0.000 FLOP/byte, Memory-Bandwidth Bound). Memory Hazard State: Loop-carried cross-iteration dependence: False, 3 loads, 0 stores. Microarchitectural Cost: TTI hardware latency cost 21 cycles, scalar 64-bit precision. Native LLVM Heuristic Reference: TTI static threshold 300 cycles, Default count 1. Hardware Ceiling: Target x86-64 with 16 physical vector registers, 32KB L1 instruction cache.",
+      "decision": 1,
+      "confidence": 0.9483439922332764,
+      "applied": false
+    }
+  ]
+}

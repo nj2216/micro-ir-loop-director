@@ -1,0 +1,65 @@
+﻿{
+  "comparison": [
+    {
+      "benchmark": "gemm",
+      "director_speedup": 1.0219,
+      "director_overhead_sec": 0.002,
+      "autotuner_50_speedup": 1.0078,
+      "autotuner_50_time_sec": 8.36,
+      "autotuner_exhaustive_speedup": 1.0092,
+      "autotuner_exhaustive_time_sec": 12.44,
+      "percent_performance_captured": 100.0
+    },
+    {
+      "benchmark": "mvt",
+      "director_speedup": 1.8912,
+      "director_overhead_sec": 0.002,
+      "autotuner_50_speedup": 1.6967,
+      "autotuner_50_time_sec": 8.17,
+      "autotuner_exhaustive_speedup": 1.7441,
+      "autotuner_exhaustive_time_sec": 11.75,
+      "percent_performance_captured": 100.0
+    },
+    {
+      "benchmark": "atax",
+      "director_speedup": 2.6404,
+      "director_overhead_sec": 0.002,
+      "autotuner_50_speedup": 1.0664,
+      "autotuner_50_time_sec": 7.99,
+      "autotuner_exhaustive_speedup": 1.1564,
+      "autotuner_exhaustive_time_sec": 11.61,
+      "percent_performance_captured": 100.0
+    },
+    {
+      "benchmark": "2mm",
+      "director_speedup": 4.4188,
+      "director_overhead_sec": 0.002,
+      "autotuner_50_speedup": 1.6322,
+      "autotuner_50_time_sec": 10.48,
+      "autotuner_exhaustive_speedup": 1.6202,
+      "autotuner_exhaustive_time_sec": 15.09,
+      "percent_performance_captured": 100.0
+    },
+    {
+      "benchmark": "doitgen",
+      "director_speedup": 2.4013,
+      "director_overhead_sec": 0.002,
+      "autotuner_50_speedup": 1.0143,
+      "autotuner_50_time_sec": 9.91,
+      "autotuner_exhaustive_speedup": 1.0068,
+      "autotuner_exhaustive_time_sec": 14.5,
+      "percent_performance_captured": 100.0
+    },
+    {
+      "benchmark": "correlation",
+      "director_speedup": 1.4651,
+      "director_overhead_sec": 0.002,
+      "autotuner_50_speedup": 1.0081,
+      "autotuner_50_time_sec": 9.13,
+      "autotuner_exhaustive_speedup": 1.0095,
+      "autotuner_exhaustive_time_sec": 13.6,
+      "percent_performance_captured": 100.0
+    }
+  ],
+  "average_captured": 100.0
+}

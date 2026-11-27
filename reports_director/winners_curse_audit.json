@@ -1,0 +1,542 @@
+﻿[
+  {
+    "benchmark": "mvt",
+    "scale": "SMALL_DATASET",
+    "loop_id": 1,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.1579,
+    "remeasured_speedup": 1.2222,
+    "baseline_median_sec": 2.2e-05,
+    "baseline_iqr_sec": 1e-06,
+    "winner_median_sec": 1.8e-05,
+    "winner_iqr_sec": 1e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "mvt",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 2,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.3515,
+    "remeasured_speedup": 1.359,
+    "baseline_median_sec": 0.000318,
+    "baseline_iqr_sec": 5.5e-06,
+    "winner_median_sec": 0.000234,
+    "winner_iqr_sec": 6e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "gemm",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 3,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.0421,
+    "remeasured_speedup": 1.0485,
+    "baseline_median_sec": 0.0014695,
+    "baseline_iqr_sec": 1.58e-05,
+    "winner_median_sec": 0.0014015,
+    "winner_iqr_sec": 3.2e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "gemver",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.2417,
+    "remeasured_speedup": 1.3322,
+    "baseline_median_sec": 0.000389,
+    "baseline_iqr_sec": 2.83e-05,
+    "winner_median_sec": 0.000292,
+    "winner_iqr_sec": 2.15e-05,
+    "is_validated": true
+  },
+  {
+    "benchmark": "symm",
+    "scale": "SMALL_DATASET",
+    "loop_id": 3,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.3235,
+    "remeasured_speedup": 1.3883,
+    "baseline_median_sec": 0.000143,
+    "baseline_iqr_sec": 1.85e-05,
+    "winner_median_sec": 0.000103,
+    "winner_iqr_sec": 1e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "syr2k",
+    "scale": "SMALL_DATASET",
+    "loop_id": 1,
+    "factors": {
+      "vf": 4,
+      "if": 2,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.0242,
+    "remeasured_speedup": 0.9455,
+    "baseline_median_sec": 0.0001215,
+    "baseline_iqr_sec": 6.3e-06,
+    "winner_median_sec": 0.0001285,
+    "winner_iqr_sec": 1.05e-05,
+    "is_validated": false
+  },
+  {
+    "benchmark": "syrk",
+    "scale": "SMALL_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 2,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.0313,
+    "remeasured_speedup": 1.0233,
+    "baseline_median_sec": 6.6e-05,
+    "baseline_iqr_sec": 4.8e-06,
+    "winner_median_sec": 6.45e-05,
+    "winner_iqr_sec": 2e-06,
+    "is_validated": false
+  },
+  {
+    "benchmark": "trmm",
+    "scale": "SMALL_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 1,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.0308,
+    "remeasured_speedup": 0.9856,
+    "baseline_median_sec": 6.85e-05,
+    "baseline_iqr_sec": 3.7e-06,
+    "winner_median_sec": 6.95e-05,
+    "winner_iqr_sec": 9.8e-06,
+    "is_validated": false
+  },
+  {
+    "benchmark": "2mm",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 1,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.5948,
+    "remeasured_speedup": 1.653,
+    "baseline_median_sec": 0.0134965,
+    "baseline_iqr_sec": 0.0005477,
+    "winner_median_sec": 0.008165,
+    "winner_iqr_sec": 0.000326,
+    "is_validated": true
+  },
+  {
+    "benchmark": "3mm",
+    "scale": "SMALL_DATASET",
+    "loop_id": 3,
+    "factors": {
+      "vf": 2,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.1278,
+    "remeasured_speedup": 1.1288,
+    "baseline_median_sec": 0.000298,
+    "baseline_iqr_sec": 2.7e-06,
+    "winner_median_sec": 0.000264,
+    "winner_iqr_sec": 1.8e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "atax",
+    "scale": "SMALL_DATASET",
+    "loop_id": 1,
+    "factors": {
+      "vf": 4,
+      "if": 2,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.0417,
+    "remeasured_speedup": 1.0625,
+    "baseline_median_sec": 2.55e-05,
+    "baseline_iqr_sec": 2.7e-06,
+    "winner_median_sec": 2.4e-05,
+    "winner_iqr_sec": 0.0,
+    "is_validated": true
+  },
+  {
+    "benchmark": "atax",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 1,
+    "factors": {
+      "vf": 4,
+      "if": 4,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.1408,
+    "remeasured_speedup": 1.0193,
+    "baseline_median_sec": 0.0002375,
+    "baseline_iqr_sec": 1.75e-05,
+    "winner_median_sec": 0.000233,
+    "winner_iqr_sec": 1.7e-05,
+    "is_validated": false
+  },
+  {
+    "benchmark": "bicg",
+    "scale": "SMALL_DATASET",
+    "loop_id": 1,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.0313,
+    "remeasured_speedup": 1.0156,
+    "baseline_median_sec": 3.25e-05,
+    "baseline_iqr_sec": 1.8e-06,
+    "winner_median_sec": 3.2e-05,
+    "winner_iqr_sec": 8e-07,
+    "is_validated": false
+  },
+  {
+    "benchmark": "doitgen",
+    "scale": "SMALL_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 1,
+      "if": 1,
+      "uf": 4,
+      "tf": false
+    },
+    "original_speedup": 1.2179,
+    "remeasured_speedup": 0.9756,
+    "baseline_median_sec": 8e-05,
+    "baseline_iqr_sec": 1e-06,
+    "winner_median_sec": 8.2e-05,
+    "winner_iqr_sec": 2.7e-06,
+    "is_validated": false
+  },
+  {
+    "benchmark": "doitgen",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.0348,
+    "remeasured_speedup": 1.0383,
+    "baseline_median_sec": 0.0037675,
+    "baseline_iqr_sec": 0.0002225,
+    "winner_median_sec": 0.0036285,
+    "winner_iqr_sec": 1.82e-05,
+    "is_validated": true
+  },
+  {
+    "benchmark": "cholesky",
+    "scale": "SMALL_DATASET",
+    "loop_id": 1,
+    "factors": {
+      "vf": 4,
+      "if": 4,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.0838,
+    "remeasured_speedup": 1.1045,
+    "baseline_median_sec": 0.000185,
+    "baseline_iqr_sec": 5e-06,
+    "winner_median_sec": 0.0001675,
+    "winner_iqr_sec": 4e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "cholesky",
+    "scale": "SMALL_DATASET",
+    "loop_id": 6,
+    "factors": {
+      "vf": 1,
+      "if": 1,
+      "uf": 4,
+      "tf": false
+    },
+    "original_speedup": 1.071,
+    "remeasured_speedup": 1.0979,
+    "baseline_median_sec": 0.000185,
+    "baseline_iqr_sec": 5e-06,
+    "winner_median_sec": 0.0001685,
+    "winner_iqr_sec": 1.8e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "durbin",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 1,
+    "factors": {
+      "vf": 4,
+      "if": 4,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 2.9792,
+    "remeasured_speedup": 3.0217,
+    "baseline_median_sec": 0.000139,
+    "baseline_iqr_sec": 1.83e-05,
+    "winner_median_sec": 4.6e-05,
+    "winner_iqr_sec": 1.7e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "gramschmidt",
+    "scale": "SMALL_DATASET",
+    "loop_id": 3,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.7557,
+    "remeasured_speedup": 1.5613,
+    "baseline_median_sec": 0.000274,
+    "baseline_iqr_sec": 3.95e-05,
+    "winner_median_sec": 0.0001755,
+    "winner_iqr_sec": 6e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "gramschmidt",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 4,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.3296,
+    "remeasured_speedup": 1.387,
+    "baseline_median_sec": 0.010248,
+    "baseline_iqr_sec": 2.05e-05,
+    "winner_median_sec": 0.0073885,
+    "winner_iqr_sec": 1.98e-05,
+    "is_validated": true
+  },
+  {
+    "benchmark": "lu",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.0365,
+    "remeasured_speedup": 1.0062,
+    "baseline_median_sec": 0.017589,
+    "baseline_iqr_sec": 0.000241,
+    "winner_median_sec": 0.01748,
+    "winner_iqr_sec": 4.58e-05,
+    "is_validated": false
+  },
+  {
+    "benchmark": "lu",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 6,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.0282,
+    "remeasured_speedup": 1.0041,
+    "baseline_median_sec": 0.017589,
+    "baseline_iqr_sec": 0.000241,
+    "winner_median_sec": 0.017517,
+    "winner_iqr_sec": 4.18e-05,
+    "is_validated": false
+  },
+  {
+    "benchmark": "ludcmp",
+    "scale": "SMALL_DATASET",
+    "loop_id": 5,
+    "factors": {
+      "vf": 2,
+      "if": 1,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.4364,
+    "remeasured_speedup": 1.4211,
+    "baseline_median_sec": 0.0003375,
+    "baseline_iqr_sec": 9.2e-06,
+    "winner_median_sec": 0.0002375,
+    "winner_iqr_sec": 4.5e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "ludcmp",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 5,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.3714,
+    "remeasured_speedup": 1.4198,
+    "baseline_median_sec": 0.014431,
+    "baseline_iqr_sec": 2.6e-05,
+    "winner_median_sec": 0.010164,
+    "winner_iqr_sec": 3.15e-05,
+    "is_validated": true
+  },
+  {
+    "benchmark": "trisolv",
+    "scale": "MEDIUM_DATASET",
+    "loop_id": 3,
+    "factors": {
+      "vf": 4,
+      "if": 4,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.043,
+    "remeasured_speedup": 0.9937,
+    "baseline_median_sec": 7.9e-05,
+    "baseline_iqr_sec": 4.3e-06,
+    "winner_median_sec": 7.95e-05,
+    "winner_iqr_sec": 2.5e-06,
+    "is_validated": false
+  },
+  {
+    "benchmark": "fdtd-2d",
+    "scale": "SMALL_DATASET",
+    "loop_id": 3,
+    "factors": {
+      "vf": 4,
+      "if": 2,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.3475,
+    "remeasured_speedup": 1.4127,
+    "baseline_median_sec": 0.0002225,
+    "baseline_iqr_sec": 2.92e-05,
+    "winner_median_sec": 0.0001575,
+    "winner_iqr_sec": 2.5e-06,
+    "is_validated": true
+  },
+  {
+    "benchmark": "heat-3d",
+    "scale": "SMALL_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 4,
+      "if": 2,
+      "uf": 1,
+      "tf": false
+    },
+    "original_speedup": 1.0727,
+    "remeasured_speedup": 0.9765,
+    "baseline_median_sec": 0.0003535,
+    "baseline_iqr_sec": 1.78e-05,
+    "winner_median_sec": 0.000362,
+    "winner_iqr_sec": 4.02e-05,
+    "is_validated": false
+  },
+  {
+    "benchmark": "jacobi-1d",
+    "scale": "SMALL_DATASET",
+    "loop_id": 3,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.5,
+    "remeasured_speedup": 1.75,
+    "baseline_median_sec": 3.5e-06,
+    "baseline_iqr_sec": 1e-06,
+    "winner_median_sec": 2e-06,
+    "winner_iqr_sec": 0.0,
+    "is_validated": true
+  },
+  {
+    "benchmark": "jacobi-2d",
+    "scale": "SMALL_DATASET",
+    "loop_id": 2,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.1544,
+    "remeasured_speedup": 0.9737,
+    "baseline_median_sec": 0.0002775,
+    "baseline_iqr_sec": 3.93e-05,
+    "winner_median_sec": 0.000285,
+    "winner_iqr_sec": 3.08e-05,
+    "is_validated": false
+  },
+  {
+    "benchmark": "seidel-2d",
+    "scale": "SMALL_DATASET",
+    "loop_id": 3,
+    "factors": {
+      "vf": 4,
+      "if": 1,
+      "uf": 2,
+      "tf": false
+    },
+    "original_speedup": 1.0513,
+    "remeasured_speedup": 1.0024,
+    "baseline_median_sec": 0.003512,
+    "baseline_iqr_sec": 9e-06,
+    "winner_median_sec": 0.0035035,
+    "winner_iqr_sec": 1.48e-05,
+    "is_validated": false
+  }
+]

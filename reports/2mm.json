@@ -1,0 +1,161 @@
+﻿{
+  "benchmark": "2mm",
+  "timestamp": "2026-09-30T16:31:11.965984",
+  "execution_metrics": {
+    "dataset_scale": "LARGE_DATASET",
+    "baseline_time_sec": 2.553695,
+    "laya_time_sec": 2.339125,
+    "speedup": 1.0917,
+    "measurement_noise_std_pct": 11.34,
+    "baseline_ir_instructions": 262,
+    "laya_ir_instructions": 616,
+    "ir_instruction_delta": 354,
+    "binary_size_bloat_pct": 22.96
+  },
+  "total_loops_queried": 14,
+  "unroll_summary": {
+    "4": 7
+  },
+  "laya_interactions": [
+    {
+      "loop_query_id": 1,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5490514039993286,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 2,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5198091268539429,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 3,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.616875171661377,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 4,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.5564587712287903,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 5,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.5338551998138428,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 6,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5752032399177551,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 7,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.7613739371299744,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 8,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5490514039993286,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 9,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5198091268539429,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 10,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.6221574544906616,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 11,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.6503393054008484,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 12,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.72311931848526,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 13,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5752032399177551,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 14,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.7293980717658997,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,1620 @@
+﻿{
+  "timestamp": "2026-09-30T13:16:06.134279",
+  "geometric_mean_speedup": 1.0679,
+  "benchmarks_evaluated": 7,
+  "results": [
+    {
+      "benchmark": "gemm",
+      "source_file": "/home/jeevan/polybench/polybench-c-4.2.1-beta/linear-algebra/blas/gemm/gemm.c",
+      "timestamp": "2026-09-30T13:15:07.736783",
+      "execution_metrics": {
+        "baseline_time_sec": 0.459497,
+        "laya_time_sec": 0.472679,
+        "speedup": 0.9721,
+        "baseline_ir_instructions": 268,
+        "laya_ir_instructions": 440,
+        "ir_instruction_delta": 172,
+        "binary_size_baseline_bytes": 17840,
+        "binary_size_laya_bytes": 21936,
+        "binary_size_bloat_pct": 22.96
+      },
+      "total_loops_queried": 12,
+      "unroll_summary": {
+        "4": 4
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 16,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 2,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 64,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 3,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 15,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 4,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 60,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 5,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 16,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 6,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 64,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 7,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 12,
+            "loads": 1,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 8,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 3,
+            "blocks": 2,
+            "insts": 20,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 9,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 5,
+            "insts": 26,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 10,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 14,
+            "insts": 75,
+            "loads": 7,
+            "stores": 5,
+            "fp_ops": 5
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 11,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 4,
+            "insts": 20,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 12,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 7,
+            "insts": 26,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark": "2mm",
+      "source_file": "/home/jeevan/polybench/polybench-c-4.2.1-beta/linear-algebra/kernels/2mm/2mm.c",
+      "timestamp": "2026-09-30T13:15:24.711161",
+      "execution_metrics": {
+        "baseline_time_sec": 1.6234,
+        "laya_time_sec": 1.639052,
+        "speedup": 0.9905,
+        "baseline_ir_instructions": 262,
+        "laya_ir_instructions": 438,
+        "ir_instruction_delta": 176,
+        "binary_size_baseline_bytes": 17840,
+        "binary_size_laya_bytes": 21936,
+        "binary_size_bloat_pct": 22.96
+      },
+      "total_loops_queried": 16,
+      "unroll_summary": {
+        "4": 4
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 16,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 2,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 64,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 3,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 15,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 4,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 60,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 5,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 17,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 6,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 68,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 7,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 16,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 8,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 64,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 9,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 3,
+            "blocks": 2,
+            "insts": 16,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 10,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 5,
+            "insts": 27,
+            "loads": 3,
+            "stores": 2,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 11,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 33,
+            "loads": 3,
+            "stores": 2,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 12,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 3,
+            "blocks": 2,
+            "insts": 15,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 13,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 5,
+            "insts": 28,
+            "loads": 4,
+            "stores": 2,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 14,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 34,
+            "loads": 4,
+            "stores": 2,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 15,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 4,
+            "insts": 20,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 16,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 7,
+            "insts": 26,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark": "3mm",
+      "source_file": "/home/jeevan/polybench/polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "timestamp": "2026-09-30T13:15:51.096689",
+      "execution_metrics": {
+        "baseline_time_sec": 2.495896,
+        "laya_time_sec": 2.506216,
+        "speedup": 0.9959,
+        "baseline_ir_instructions": 298,
+        "laya_ir_instructions": 481,
+        "ir_instruction_delta": 183,
+        "binary_size_baseline_bytes": 17840,
+        "binary_size_laya_bytes": 21936,
+        "binary_size_bloat_pct": 22.96
+      },
+      "total_loops_queried": 19,
+      "unroll_summary": {
+        "4": 4
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 17,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 2,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 68,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 3,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 17,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 4,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 68,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 5,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 17,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 6,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 68,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 7,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 18,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 8,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 72,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 9,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 3,
+            "blocks": 2,
+            "insts": 15,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 10,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 5,
+            "insts": 26,
+            "loads": 3,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 11,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 32,
+            "loads": 3,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 12,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 3,
+            "blocks": 2,
+            "insts": 15,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 13,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 5,
+            "insts": 26,
+            "loads": 3,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 14,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 32,
+            "loads": 3,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 15,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 3,
+            "blocks": 2,
+            "insts": 15,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 16,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 5,
+            "insts": 26,
+            "loads": 3,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 17,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 32,
+            "loads": 3,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 18,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 4,
+            "insts": 20,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 19,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 7,
+            "insts": 26,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark": "atax",
+      "source_file": "/home/jeevan/polybench/polybench-c-4.2.1-beta/linear-algebra/kernels/atax/atax.c",
+      "timestamp": "2026-09-30T13:15:51.771781",
+      "execution_metrics": {
+        "baseline_time_sec": 0.00376,
+        "laya_time_sec": 0.003322,
+        "speedup": 1.1318,
+        "baseline_ir_instructions": 238,
+        "laya_ir_instructions": 273,
+        "ir_instruction_delta": 35,
+        "binary_size_baseline_bytes": 17888,
+        "binary_size_laya_bytes": 17888,
+        "binary_size_bloat_pct": 0.0
+      },
+      "total_loops_queried": 8,
+      "unroll_summary": {
+        "4": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 2,
+            "insts": 11,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 2
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.5,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 2,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 16,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 3,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 64,
+            "loads": 0,
+            "stores": 4,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 4,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 2,
+            "insts": 8,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.5,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 5,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 14,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 6,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 14,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 7,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 38,
+            "loads": 6,
+            "stores": 3,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 8,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 4,
+            "insts": 16,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark": "bicg",
+      "source_file": "/home/jeevan/polybench/polybench-c-4.2.1-beta/linear-algebra/kernels/bicg/bicg.c",
+      "timestamp": "2026-09-30T13:15:52.482104",
+      "execution_metrics": {
+        "baseline_time_sec": 0.008518,
+        "laya_time_sec": 0.008872,
+        "speedup": 0.9601,
+        "baseline_ir_instructions": 184,
+        "laya_ir_instructions": 240,
+        "ir_instruction_delta": 56,
+        "binary_size_baseline_bytes": 17888,
+        "binary_size_laya_bytes": 17888,
+        "binary_size_bloat_pct": 0.0
+      },
+      "total_loops_queried": 8,
+      "unroll_summary": {
+        "4": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 2,
+            "insts": 12,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.5,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 2,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 13,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 1
+          },
+          "output_decision": {
+            "predicted_factor": 4,
+            "confidence": 0.94,
+            "applied": true,
+            "reason": "Confidence >= 0.70 threshold"
+          }
+        },
+        {
+          "loop_query_id": 3,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 59,
+            "loads": 0,
+            "stores": 5,
+            "fp_ops": 5
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.9,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 4,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 2,
+            "insts": 8,
+            "loads": 0,
+            "stores": 1,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.5,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 5,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 21,
+            "loads": 6,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 6,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 5,
+            "insts": 30,
+            "loads": 6,
+            "stores": 3,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 7,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 4,
+            "insts": 16,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 8,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 4,
+            "insts": 16,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark": "jacobi-1d",
+      "source_file": "/home/jeevan/polybench/stencils/jacobi-1d/jacobi-1d.c",
+      "timestamp": "2026-09-30T13:15:52.974751",
+      "execution_metrics": {
+        "baseline_time_sec": 0.000917,
+        "laya_time_sec": 0.000564,
+        "speedup": 1.6259,
+        "baseline_ir_instructions": 274,
+        "laya_ir_instructions": 274,
+        "ir_instruction_delta": 0,
+        "binary_size_baseline_bytes": 17848,
+        "binary_size_laya_bytes": 17848,
+        "binary_size_bloat_pct": 0.0
+      },
+      "total_loops_queried": 5,
+      "unroll_summary": {},
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 2,
+            "insts": 16,
+            "loads": 0,
+            "stores": 2,
+            "fp_ops": 4
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.5,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 2,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 21,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 3
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 3,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 20,
+            "loads": 3,
+            "stores": 1,
+            "fp_ops": 3
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 4,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 8,
+            "insts": 49,
+            "loads": 6,
+            "stores": 2,
+            "fp_ops": 6
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 5,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 4,
+            "insts": 16,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark": "jacobi-2d",
+      "source_file": "/home/jeevan/polybench/stencils/jacobi-2d/jacobi-2d.c",
+      "timestamp": "2026-09-30T13:16:06.133877",
+      "execution_metrics": {
+        "baseline_time_sec": 1.193448,
+        "laya_time_sec": 1.276578,
+        "speedup": 0.9349,
+        "baseline_ir_instructions": 329,
+        "laya_ir_instructions": 329,
+        "ir_instruction_delta": 0,
+        "binary_size_baseline_bytes": 17848,
+        "binary_size_laya_bytes": 17848,
+        "binary_size_bloat_pct": 0.0
+      },
+      "total_loops_queried": 9,
+      "unroll_summary": {},
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 2,
+            "insts": 23,
+            "loads": 0,
+            "stores": 2,
+            "fp_ops": 2
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.5,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 2,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 5,
+            "insts": 29,
+            "loads": 0,
+            "stores": 2,
+            "fp_ops": 2
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.5,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 3,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 3,
+            "blocks": 2,
+            "insts": 35,
+            "loads": 5,
+            "stores": 1,
+            "fp_ops": 5
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 4,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 5,
+            "insts": 42,
+            "loads": 5,
+            "stores": 1,
+            "fp_ops": 5
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 5,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 3,
+            "blocks": 2,
+            "insts": 35,
+            "loads": 5,
+            "stores": 1,
+            "fp_ops": 5
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 6,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 5,
+            "insts": 41,
+            "loads": 5,
+            "stores": 1,
+            "fp_ops": 5
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 7,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 14,
+            "insts": 91,
+            "loads": 10,
+            "stores": 2,
+            "fp_ops": 10
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 8,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 2,
+            "blocks": 4,
+            "insts": 20,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        },
+        {
+          "loop_query_id": 9,
+          "input_features": {
+            "trip_count": -1,
+            "trip_multiple": 1,
+            "depth": 1,
+            "blocks": 7,
+            "insts": 26,
+            "loads": 5,
+            "stores": 2,
+            "fp_ops": 0
+          },
+          "output_decision": {
+            "predicted_factor": 1,
+            "confidence": 0.95,
+            "applied": false,
+            "reason": "Rejected / Fallback to LLVM"
+          }
+        }
+      ]
+    }
+  ]
+}

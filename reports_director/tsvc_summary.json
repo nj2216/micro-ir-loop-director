@@ -1,0 +1,1218 @@
+﻿{
+  "suite": "TSVC",
+  "total_loops": 151,
+  "geometric_mean_speedup": 1.0057,
+  "vector_speedup_count": 11,
+  "safeguard_neutral_count": 133,
+  "regression_count": 7,
+  "loops": [
+    {
+      "loop": "S000",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S111",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1111",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1112",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1113",
+      "base_time": 0.07,
+      "director_time": 0.06,
+      "speedup": 1.1667,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1115",
+      "base_time": 0.08,
+      "director_time": 0.07,
+      "speedup": 1.1429,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1119",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S112",
+      "base_time": 0.12,
+      "director_time": 0.12,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S113",
+      "base_time": 0.08,
+      "director_time": 0.07,
+      "speedup": 1.1429,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S114",
+      "base_time": 0.06,
+      "director_time": 0.05,
+      "speedup": 1.2,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S115",
+      "base_time": 0.22,
+      "director_time": 0.18,
+      "speedup": 1.2222,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S116",
+      "base_time": 0.17,
+      "director_time": 0.17,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1161",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S118",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S119",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S121",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1213",
+      "base_time": 0.08,
+      "director_time": 0.09,
+      "speedup": 0.8889,
+      "status": "Regression",
+      "checksum_match": true
+    },
+    {
+      "loop": "S122",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1221",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S123",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1232",
+      "base_time": 0.1,
+      "director_time": 0.1,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S124",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1244",
+      "base_time": 0.09,
+      "director_time": 0.09,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S125",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1251",
+      "base_time": 0.2,
+      "director_time": 0.2,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S126",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S127",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1279",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S128",
+      "base_time": 0.09,
+      "director_time": 0.1,
+      "speedup": 0.9,
+      "status": "Regression",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1281",
+      "base_time": 0.23,
+      "director_time": 0.2,
+      "speedup": 1.15,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S131",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S13110",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S132",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1351",
+      "base_time": 0.14,
+      "director_time": 0.14,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S141",
+      "base_time": 0.05,
+      "director_time": 0.06,
+      "speedup": 0.8333,
+      "status": "Regression",
+      "checksum_match": true
+    },
+    {
+      "loop": "S1421",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S151",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S152",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S161",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S162",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S171",
+      "base_time": 0.01,
+      "director_time": 0.01,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S172",
+      "base_time": 0.03,
+      "director_time": 0.04,
+      "speedup": 0.75,
+      "status": "Regression",
+      "checksum_match": true
+    },
+    {
+      "loop": "S173",
+      "base_time": 0.09,
+      "director_time": 0.09,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S174",
+      "base_time": 0.09,
+      "director_time": 0.09,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S175",
+      "base_time": 0.01,
+      "director_time": 0.01,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S176",
+      "base_time": 0.0,
+      "director_time": 0.0,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2101",
+      "base_time": 0.01,
+      "director_time": 0.01,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2102",
+      "base_time": 0.2,
+      "director_time": 0.2,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S211",
+      "base_time": 0.09,
+      "director_time": 0.09,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2111",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S212",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S221",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S222",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2233",
+      "base_time": 0.21,
+      "director_time": 0.21,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2244",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2251",
+      "base_time": 0.1,
+      "director_time": 0.09,
+      "speedup": 1.1111,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2275",
+      "base_time": 0.21,
+      "director_time": 0.21,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S231",
+      "base_time": 0.2,
+      "director_time": 0.19,
+      "speedup": 1.0526,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S232",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S233",
+      "base_time": 0.38,
+      "director_time": 0.38,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S235",
+      "base_time": 0.39,
+      "director_time": 0.39,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S241",
+      "base_time": 0.15,
+      "director_time": 0.15,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S242",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S243",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S244",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S251",
+      "base_time": 0.11,
+      "director_time": 0.1,
+      "speedup": 1.1,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S252",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S253",
+      "base_time": 0.04,
+      "director_time": 0.03,
+      "speedup": 1.3333,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S254",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S255",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S256",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S257",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S258",
+      "base_time": 0.01,
+      "director_time": 0.01,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S261",
+      "base_time": 0.07,
+      "director_time": 0.08,
+      "speedup": 0.875,
+      "status": "Regression",
+      "checksum_match": true
+    },
+    {
+      "loop": "S271",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2710",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2711",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S2712",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S272",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S273",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S274",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S275",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S276",
+      "base_time": 0.19,
+      "director_time": 0.19,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S277",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S278",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S279",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S281",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S291",
+      "base_time": 0.17,
+      "director_time": 0.1,
+      "speedup": 1.7,
+      "status": "Vector Speedup",
+      "checksum_match": true
+    },
+    {
+      "loop": "S292",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S293",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S311",
+      "base_time": 0.0,
+      "director_time": 0.0,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S3110",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S3111",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S31111",
+      "base_time": 0.0,
+      "director_time": 0.0,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S3112",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S3113",
+      "base_time": 0.41,
+      "director_time": 0.41,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S312",
+      "base_time": 1.02,
+      "director_time": 1.01,
+      "speedup": 1.0099,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S313",
+      "base_time": 0.51,
+      "director_time": 0.51,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S314",
+      "base_time": 0.51,
+      "director_time": 0.51,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S315",
+      "base_time": 0.1,
+      "director_time": 0.1,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S316",
+      "base_time": 0.51,
+      "director_time": 0.51,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S317",
+      "base_time": 0.25,
+      "director_time": 0.25,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S318",
+      "base_time": 0.11,
+      "director_time": 0.11,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S319",
+      "base_time": 0.2,
+      "director_time": 0.21,
+      "speedup": 0.9524,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S321",
+      "base_time": 0.1,
+      "director_time": 0.1,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S322",
+      "base_time": 0.1,
+      "director_time": 0.1,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S323",
+      "base_time": 0.1,
+      "director_time": 0.1,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S3251",
+      "base_time": 0.09,
+      "director_time": 0.09,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S331",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S332",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S341",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S342",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S343",
+      "base_time": 0.01,
+      "director_time": 0.01,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S351",
+      "base_time": 0.16,
+      "director_time": 0.16,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S352",
+      "base_time": 0.81,
+      "director_time": 0.81,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S353",
+      "base_time": 0.04,
+      "director_time": 0.04,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S4112",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S4113",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S4114",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S4115",
+      "base_time": 0.1,
+      "director_time": 0.1,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S4116",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S4117",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S4121",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S421",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S422",
+      "base_time": 0.11,
+      "director_time": 0.11,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S423",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S424",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S431",
+      "base_time": 0.14,
+      "director_time": 0.14,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S441",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S442",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S443",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S451",
+      "base_time": 0.13,
+      "director_time": 0.13,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S452",
+      "base_time": 0.08,
+      "director_time": 0.08,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S453",
+      "base_time": 0.1,
+      "director_time": 0.1,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S471",
+      "base_time": 0.03,
+      "director_time": 0.03,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S481",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S482",
+      "base_time": 0.05,
+      "director_time": 0.05,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "S491",
+      "base_time": 0.06,
+      "director_time": 0.06,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VA",
+      "base_time": 0.15,
+      "director_time": 0.15,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VAG",
+      "base_time": 0.06,
+      "director_time": 0.07,
+      "speedup": 0.8571,
+      "status": "Regression",
+      "checksum_match": true
+    },
+    {
+      "loop": "VAS",
+      "base_time": 0.09,
+      "director_time": 0.09,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VBOR",
+      "base_time": 0.11,
+      "director_time": 0.11,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VDOTR",
+      "base_time": 1.02,
+      "director_time": 1.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VIF",
+      "base_time": 0.02,
+      "director_time": 0.02,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VPV",
+      "base_time": 0.14,
+      "director_time": 0.14,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VPVPV",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VPVTS",
+      "base_time": 0.01,
+      "director_time": 0.01,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VPVTV",
+      "base_time": 0.07,
+      "director_time": 0.07,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VSUMR",
+      "base_time": 0.0,
+      "director_time": 0.0,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VTV",
+      "base_time": 0.14,
+      "director_time": 0.14,
+      "speedup": 1.0,
+      "status": "Clean Safeguard",
+      "checksum_match": true
+    },
+    {
+      "loop": "VTVTV",
+      "base_time": 0.07,
+      "director_time": 0.08,
+      "speedup": 0.875,
+      "status": "Regression",
+      "checksum_match": true
+    }
+  ]
+}

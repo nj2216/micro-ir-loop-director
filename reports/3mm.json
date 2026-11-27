@@ -1,0 +1,181 @@
+﻿{
+  "benchmark": "3mm",
+  "timestamp": "2026-09-30T16:31:48.247560",
+  "execution_metrics": {
+    "dataset_scale": "LARGE_DATASET",
+    "baseline_time_sec": 3.230978,
+    "laya_time_sec": 3.376706,
+    "speedup": 0.9568,
+    "measurement_noise_std_pct": 26.68,
+    "baseline_ir_instructions": 298,
+    "laya_ir_instructions": 696,
+    "ir_instruction_delta": 398,
+    "binary_size_bloat_pct": 22.96
+  },
+  "total_loops_queried": 16,
+  "unroll_summary": {
+    "4": 7
+  },
+  "laya_interactions": [
+    {
+      "loop_query_id": 1,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.5073268413543701,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 2,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5440753698348999,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 3,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.5564587712287903,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 4,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.5732706785202026,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 5,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5287919044494629,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 6,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5362975597381592,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 7,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5752032399177551,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 8,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.7352592349052429,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 9,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.5812268853187561,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 10,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5440753698348999,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 11,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.5686591863632202,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 12,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5544621348381042,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 13,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5287919044494629,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 14,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5362975597381592,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 15,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.5752032399177551,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 16,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.708843469619751,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    }
+  ]
+}

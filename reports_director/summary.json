@@ -1,0 +1,1897 @@
+﻿{
+  "timestamp": "2026-10-04T12:23:29.731981",
+  "geometric_mean_speedup": 1.2574,
+  "benchmarks_evaluated": 30,
+  "results": [
+    {
+      "benchmark": "3mm",
+      "timestamp": "2026-10-04T12:20:17.223033",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.020294,
+        "laya_time_sec": 0.004586,
+        "speedup": 4.4252,
+        "measurement_noise_std_pct": 0.02,
+        "baseline_ir_instructions": 309,
+        "laya_ir_instructions": 683,
+        "ir_instruction_delta": 374,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 21936,
+        "binary_size_delta_pct": 22.96
+      },
+      "total_loops_queried": 3,
+      "strategies_applied": [
+        "VF=2, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 2,
+        "VF=2, IF=1, UF=2, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.893124,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.895123,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=2, IF=1, UF=2, TF=False",
+          "vector_width": 2,
+          "interleave": 1,
+          "unroll": 2,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.930699,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "atax",
+      "timestamp": "2026-10-04T12:20:24.096102",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.000251,
+        "laya_time_sec": 0.000109,
+        "speedup": 2.3028,
+        "measurement_noise_std_pct": 8.21,
+        "baseline_ir_instructions": 228,
+        "laya_ir_instructions": 285,
+        "ir_instruction_delta": 57,
+        "baseline_binary_bytes": 17888,
+        "laya_binary_bytes": 17888,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 3,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 2,
+        "VF=4, IF=4, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.697379,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.990945,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.969966,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "bicg",
+      "timestamp": "2026-10-04T12:20:29.275632",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.000375,
+        "laya_time_sec": 0.000373,
+        "speedup": 1.0054,
+        "measurement_noise_std_pct": 0.45,
+        "baseline_ir_instructions": 198,
+        "laya_ir_instructions": 198,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17888,
+        "laya_binary_bytes": 17888,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 1,
+      "strategies_applied": [
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=1, IF=1, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.83141,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "jacobi-1d",
+      "timestamp": "2026-10-04T12:20:35.568982",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 2.2e-05,
+        "laya_time_sec": 2e-05,
+        "speedup": 1.1,
+        "measurement_noise_std_pct": 68.45,
+        "baseline_ir_instructions": 272,
+        "laya_ir_instructions": 228,
+        "ir_instruction_delta": -44,
+        "baseline_binary_bytes": 17848,
+        "laya_binary_bytes": 17848,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 3,
+      "strategies_applied": [
+        "VF=4, IF=2, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=2, UF=1, TF=False": 2
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.934101,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=2, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 2,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.975071,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=2, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 2,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.975071,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "jacobi-2d",
+      "timestamp": "2026-10-04T12:20:42.281331",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.004723,
+        "laya_time_sec": 0.004743,
+        "speedup": 0.9958,
+        "measurement_noise_std_pct": 0.95,
+        "baseline_ir_instructions": 400,
+        "laya_ir_instructions": 400,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17848,
+        "laya_binary_bytes": 17848,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 3,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=4, UF=1, TF=False": 2
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.939549,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.97968,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.97968,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "gemm",
+      "timestamp": "2026-10-04T12:20:48.088915",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.001493,
+        "laya_time_sec": 0.001434,
+        "speedup": 1.0411,
+        "measurement_noise_std_pct": 1.86,
+        "baseline_ir_instructions": 508,
+        "laya_ir_instructions": 426,
+        "ir_instruction_delta": -82,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=8, TF=False",
+        "VF=4, IF=2, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=4, UF=8, TF=False": 1,
+        "VF=4, IF=2, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=8, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 8,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.996274,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=2, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 2,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.991764,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "2mm",
+      "timestamp": "2026-10-04T12:20:54.241353",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.012945,
+        "laya_time_sec": 0.003192,
+        "speedup": 4.0555,
+        "measurement_noise_std_pct": 0.08,
+        "baseline_ir_instructions": 277,
+        "laya_ir_instructions": 508,
+        "ir_instruction_delta": 231,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=2, IF=1, UF=2, TF=False",
+        "VF=2, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=2, IF=1, UF=1, TF=False": 1,
+        "VF=2, IF=1, UF=2, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=2, IF=1, UF=1, TF=False",
+          "vector_width": 2,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.517046,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=2, IF=1, UF=2, TF=False",
+          "vector_width": 2,
+          "interleave": 1,
+          "unroll": 2,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.930699,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "gemver",
+      "timestamp": "2026-10-04T12:21:01.508312",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.000418,
+        "laya_time_sec": 0.000257,
+        "speedup": 1.6265,
+        "measurement_noise_std_pct": 8.86,
+        "baseline_ir_instructions": 317,
+        "laya_ir_instructions": 558,
+        "ir_instruction_delta": 241,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 4,
+      "strategies_applied": [
+        "VF=4, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=1, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=1, UF=2, TF=False": 2,
+        "VF=4, IF=1, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.945001,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=2, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 2,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.908062,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=2, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 2,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.914754,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.923653,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "gesummv",
+      "timestamp": "2026-10-04T12:21:06.407167",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.000148,
+        "laya_time_sec": 0.000152,
+        "speedup": 0.9737,
+        "measurement_noise_std_pct": 5.51,
+        "baseline_ir_instructions": 181,
+        "laya_ir_instructions": 181,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 1,
+      "strategies_applied": [
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=1, IF=1, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.943627,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "symm",
+      "timestamp": "2026-10-04T12:21:12.323971",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.004726,
+        "laya_time_sec": 0.003559,
+        "speedup": 1.3279,
+        "measurement_noise_std_pct": 0.39,
+        "baseline_ir_instructions": 355,
+        "laya_ir_instructions": 512,
+        "ir_instruction_delta": 157,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=2, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=2, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=4, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=2, IF=1, UF=1, TF=False",
+          "vector_width": 2,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.784623,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.983925,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "syrk",
+      "timestamp": "2026-10-04T12:21:17.966201",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.001339,
+        "laya_time_sec": 0.001323,
+        "speedup": 1.0121,
+        "measurement_noise_std_pct": 1.65,
+        "baseline_ir_instructions": 330,
+        "laya_ir_instructions": 330,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=4, UF=1, TF=False": 2
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.933143,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.542138,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "syr2k",
+      "timestamp": "2026-10-04T12:21:23.599539",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.003174,
+        "laya_time_sec": 0.003322,
+        "speedup": 0.9554,
+        "measurement_noise_std_pct": 0.67,
+        "baseline_ir_instructions": 339,
+        "laya_ir_instructions": 339,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=4, UF=1, TF=False": 1,
+        "VF=4, IF=1, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.933143,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.677712,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "trmm",
+      "timestamp": "2026-10-04T12:21:29.408432",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.003622,
+        "laya_time_sec": 0.003497,
+        "speedup": 1.0357,
+        "measurement_noise_std_pct": 0.43,
+        "baseline_ir_instructions": 427,
+        "laya_ir_instructions": 355,
+        "ir_instruction_delta": -72,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=8, TF=False",
+        "VF=1, IF=1, UF=4, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=4, UF=8, TF=False": 1,
+        "VF=1, IF=1, UF=4, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=8, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 8,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.996166,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=4, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 4,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.785657,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "doitgen",
+      "timestamp": "2026-10-04T12:21:36.938846",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.003643,
+        "laya_time_sec": 0.001548,
+        "speedup": 2.3534,
+        "measurement_noise_std_pct": 0.11,
+        "baseline_ir_instructions": 454,
+        "laya_ir_instructions": 420,
+        "ir_instruction_delta": -34,
+        "baseline_binary_bytes": 17880,
+        "laya_binary_bytes": 17880,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 4,
+      "strategies_applied": [
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=4, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=1, IF=1, UF=4, TF=False": 1,
+        "VF=4, IF=1, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=4, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 4,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.494165,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.640478,
+          "applied": false
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.90204,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.757019,
+          "applied": false
+        }
+      ]
+    },
+    {
+      "benchmark": "mvt",
+      "timestamp": "2026-10-04T12:21:42.842890",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.000318,
+        "laya_time_sec": 0.000216,
+        "speedup": 1.4722,
+        "measurement_noise_std_pct": 0.82,
+        "baseline_ir_instructions": 197,
+        "laya_ir_instructions": 387,
+        "ir_instruction_delta": 190,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=2, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 1,
+        "VF=2, IF=1, UF=2, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.972179,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=2, IF=1, UF=2, TF=False",
+          "vector_width": 2,
+          "interleave": 1,
+          "unroll": 2,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.942937,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "cholesky",
+      "timestamp": "2026-10-04T12:21:51.285160",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.008982,
+        "laya_time_sec": 0.008742,
+        "speedup": 1.0275,
+        "measurement_noise_std_pct": 0.29,
+        "baseline_ir_instructions": 402,
+        "laya_ir_instructions": 341,
+        "ir_instruction_delta": -61,
+        "baseline_binary_bytes": 17944,
+        "laya_binary_bytes": 17944,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 5,
+      "strategies_applied": [
+        "VF=4, IF=2, UF=4, TF=False",
+        "VF=4, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 1,
+        "VF=1, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=2, UF=4, TF=False": 1,
+        "VF=4, IF=1, UF=2, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.776748,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.570319,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.849043,
+          "applied": false
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=4, IF=2, UF=4, TF=False",
+          "vector_width": 4,
+          "interleave": 2,
+          "unroll": 4,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.698629,
+          "applied": true
+        },
+        {
+          "loop_query_id": 5,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=2, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 2,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.526128,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "durbin",
+      "timestamp": "2026-10-04T12:21:56.246055",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.000125,
+        "laya_time_sec": 0.000118,
+        "speedup": 1.0593,
+        "measurement_noise_std_pct": 6.9,
+        "baseline_ir_instructions": 225,
+        "laya_ir_instructions": 165,
+        "ir_instruction_delta": -60,
+        "baseline_binary_bytes": 17888,
+        "laya_binary_bytes": 17888,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 1,
+      "strategies_applied": [
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=1, IF=1, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.937412,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "gramschmidt",
+      "timestamp": "2026-10-04T12:22:03.414252",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.010264,
+        "laya_time_sec": 0.008295,
+        "speedup": 1.2374,
+        "measurement_noise_std_pct": 0.16,
+        "baseline_ir_instructions": 384,
+        "laya_ir_instructions": 416,
+        "ir_instruction_delta": 32,
+        "baseline_binary_bytes": 17944,
+        "laya_binary_bytes": 17944,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 4,
+      "strategies_applied": [
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 2,
+        "VF=1, IF=1, UF=1, TF=False": 2
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.898978,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.730279,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.925392,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.840679,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "lu",
+      "timestamp": "2026-10-04T12:22:12.039142",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.017627,
+        "laya_time_sec": 0.0175,
+        "speedup": 1.0073,
+        "measurement_noise_std_pct": 10.47,
+        "baseline_ir_instructions": 398,
+        "laya_ir_instructions": 318,
+        "ir_instruction_delta": -80,
+        "baseline_binary_bytes": 17888,
+        "laya_binary_bytes": 17888,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 5,
+      "strategies_applied": [
+        "VF=4, IF=1, UF=4, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 1,
+        "VF=1, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=1, UF=4, TF=False": 2
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.776748,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.570319,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.849043,
+          "applied": false
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=4, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 4,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.504933,
+          "applied": true
+        },
+        {
+          "loop_query_id": 5,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=4, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 4,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.504933,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "ludcmp",
+      "timestamp": "2026-10-04T12:22:19.853697",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.014566,
+        "laya_time_sec": 0.014476,
+        "speedup": 1.0062,
+        "measurement_noise_std_pct": 0.21,
+        "baseline_ir_instructions": 486,
+        "laya_ir_instructions": 347,
+        "ir_instruction_delta": -139,
+        "baseline_binary_bytes": 17896,
+        "laya_binary_bytes": 17896,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 4,
+      "strategies_applied": [
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 2,
+        "VF=1, IF=1, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.967818,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.776748,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.570319,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.849043,
+          "applied": false
+        }
+      ]
+    },
+    {
+      "benchmark": "trisolv",
+      "timestamp": "2026-10-04T12:22:25.748103",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 9.2e-05,
+        "laya_time_sec": 9.2e-05,
+        "speedup": 1.0,
+        "measurement_noise_std_pct": 1.83,
+        "baseline_ir_instructions": 162,
+        "laya_ir_instructions": 194,
+        "ir_instruction_delta": 32,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=4, IF=1, UF=2, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=1, UF=2, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.776748,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=2, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 2,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.701927,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "fdtd-2d",
+      "timestamp": "2026-10-04T12:22:33.854459",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.003743,
+        "laya_time_sec": 0.003758,
+        "speedup": 0.996,
+        "measurement_noise_std_pct": 0.76,
+        "baseline_ir_instructions": 719,
+        "laya_ir_instructions": 525,
+        "ir_instruction_delta": -194,
+        "baseline_binary_bytes": 21936,
+        "laya_binary_bytes": 21936,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 5,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=2, UF=1, TF=False",
+        "VF=4, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=4, UF=1, TF=False": 1,
+        "VF=4, IF=2, UF=1, TF=False": 2
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.94484,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.93244,
+          "applied": false
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.971818,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=4, IF=2, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 2,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.965365,
+          "applied": true
+        },
+        {
+          "loop_query_id": 5,
+          "payload": {},
+          "strategy": "VF=4, IF=2, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 2,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.895654,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "heat-3d",
+      "timestamp": "2026-10-04T12:22:40.886839",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.006599,
+        "laya_time_sec": 0.00643,
+        "speedup": 1.0263,
+        "measurement_noise_std_pct": 15.98,
+        "baseline_ir_instructions": 852,
+        "laya_ir_instructions": 1397,
+        "ir_instruction_delta": 545,
+        "baseline_binary_bytes": 21936,
+        "laya_binary_bytes": 21936,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 3,
+      "strategies_applied": [
+        "VF=4, IF=1, UF=8, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=8, TF=False": 3
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=8, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 8,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.972403,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=8, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 8,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.971235,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=8, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 8,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.971235,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "seidel-2d",
+      "timestamp": "2026-10-04T12:22:47.616959",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.109246,
+        "laya_time_sec": 0.109263,
+        "speedup": 0.9998,
+        "measurement_noise_std_pct": 0.1,
+        "baseline_ir_instructions": 162,
+        "laya_ir_instructions": 162,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17848,
+        "laya_binary_bytes": 17848,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 2,
+      "strategies_applied": [
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 1,
+        "VF=1, IF=1, UF=1, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.918638,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.812854,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "adi",
+      "timestamp": "2026-10-04T12:22:55.437060",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.044831,
+        "laya_time_sec": 0.044867,
+        "speedup": 0.9992,
+        "measurement_noise_std_pct": 0.39,
+        "baseline_ir_instructions": 325,
+        "laya_ir_instructions": 325,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 4,
+      "strategies_applied": [
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=1, IF=1, UF=1, TF=False": 4
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.95941,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.878462,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.991487,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.982935,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "correlation",
+      "timestamp": "2026-10-04T12:23:03.431220",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.007524,
+        "laya_time_sec": 0.005198,
+        "speedup": 1.4475,
+        "measurement_noise_std_pct": 0.37,
+        "baseline_ir_instructions": 256,
+        "laya_ir_instructions": 802,
+        "ir_instruction_delta": 546,
+        "baseline_binary_bytes": 17896,
+        "laya_binary_bytes": 21992,
+        "binary_size_delta_pct": 22.89
+      },
+      "total_loops_queried": 5,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=8, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=4, UF=8, TF=False": 1,
+        "VF=1, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=1, UF=1, TF=False": 3
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=8, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 8,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.977429,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.915477,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.767698,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.920536,
+          "applied": true
+        },
+        {
+          "loop_query_id": 5,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.919623,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "deriche",
+      "timestamp": "2026-10-04T12:23:12.202956",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.004164,
+        "laya_time_sec": 0.004161,
+        "speedup": 1.0007,
+        "measurement_noise_std_pct": 0.41,
+        "baseline_ir_instructions": 336,
+        "laya_ir_instructions": 336,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17840,
+        "laya_binary_bytes": 17840,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 6,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=1, TF=False",
+        "VF=4, IF=2, UF=1, TF=False",
+        "VF=2, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=2, UF=1, TF=False": 1,
+        "VF=1, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=4, UF=1, TF=False": 2,
+        "VF=2, IF=1, UF=1, TF=False": 2
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=2, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 2,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.796022,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.700463,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.953727,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=2, IF=1, UF=1, TF=False",
+          "vector_width": 2,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.921444,
+          "applied": true
+        },
+        {
+          "loop_query_id": 5,
+          "payload": {},
+          "strategy": "VF=2, IF=1, UF=1, TF=False",
+          "vector_width": 2,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.907294,
+          "applied": true
+        },
+        {
+          "loop_query_id": 6,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.953727,
+          "applied": true
+        }
+      ]
+    },
+    {
+      "benchmark": "floyd-warshall",
+      "timestamp": "2026-10-04T12:23:17.678465",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.057563,
+        "laya_time_sec": 0.058311,
+        "speedup": 0.9872,
+        "measurement_noise_std_pct": 0.05,
+        "baseline_ir_instructions": 261,
+        "laya_ir_instructions": 212,
+        "ir_instruction_delta": -49,
+        "baseline_binary_bytes": 17848,
+        "laya_binary_bytes": 17848,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 1,
+      "strategies_applied": [],
+      "strategy_summary": {},
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.533695,
+          "applied": false
+        }
+      ]
+    },
+    {
+      "benchmark": "nussinov",
+      "timestamp": "2026-10-04T12:23:22.650591",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.011494,
+        "laya_time_sec": 0.011511,
+        "speedup": 0.9985,
+        "measurement_noise_std_pct": 0.05,
+        "baseline_ir_instructions": 169,
+        "laya_ir_instructions": 169,
+        "ir_instruction_delta": 0,
+        "baseline_binary_bytes": 17896,
+        "laya_binary_bytes": 17896,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 1,
+      "strategies_applied": [],
+      "strategy_summary": {},
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.799574,
+          "applied": false
+        }
+      ]
+    },
+    {
+      "benchmark": "covariance",
+      "timestamp": "2026-10-04T12:23:29.731710",
+      "execution_metrics": {
+        "dataset_scale": "MEDIUM_DATASET",
+        "baseline_time_sec": 0.007945,
+        "laya_time_sec": 0.00567,
+        "speedup": 1.4012,
+        "measurement_noise_std_pct": 2.23,
+        "baseline_ir_instructions": 552,
+        "laya_ir_instructions": 608,
+        "ir_instruction_delta": 56,
+        "baseline_binary_bytes": 17848,
+        "laya_binary_bytes": 17848,
+        "binary_size_delta_pct": 0.0
+      },
+      "total_loops_queried": 4,
+      "strategies_applied": [
+        "VF=4, IF=4, UF=8, TF=False",
+        "VF=4, IF=1, UF=1, TF=False",
+        "VF=1, IF=1, UF=1, TF=False"
+      ],
+      "strategy_summary": {
+        "VF=4, IF=1, UF=1, TF=False": 2,
+        "VF=1, IF=1, UF=1, TF=False": 1,
+        "VF=4, IF=4, UF=8, TF=False": 1
+      },
+      "laya_interactions": [
+        {
+          "loop_query_id": 1,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.870641,
+          "applied": true
+        },
+        {
+          "loop_query_id": 2,
+          "payload": {},
+          "strategy": "VF=1, IF=1, UF=1, TF=False",
+          "vector_width": 1,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.915477,
+          "applied": true
+        },
+        {
+          "loop_query_id": 3,
+          "payload": {},
+          "strategy": "VF=4, IF=4, UF=8, TF=False",
+          "vector_width": 4,
+          "interleave": 4,
+          "unroll": 8,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.986649,
+          "applied": true
+        },
+        {
+          "loop_query_id": 4,
+          "payload": {},
+          "strategy": "VF=4, IF=1, UF=1, TF=False",
+          "vector_width": 4,
+          "interleave": 1,
+          "unroll": 1,
+          "tail_folded": false,
+          "tail_folded_applied": false,
+          "confidence": 0.919623,
+          "applied": true
+        }
+      ]
+    }
+  ]
+}

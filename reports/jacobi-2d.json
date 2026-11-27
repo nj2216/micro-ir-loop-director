@@ -1,0 +1,101 @@
+﻿{
+  "benchmark": "jacobi-2d",
+  "timestamp": "2026-09-30T16:32:15.501515",
+  "execution_metrics": {
+    "dataset_scale": "LARGE_DATASET",
+    "baseline_time_sec": 2.995055,
+    "laya_time_sec": 2.495852,
+    "speedup": 1.2,
+    "measurement_noise_std_pct": 27.47,
+    "baseline_ir_instructions": 329,
+    "laya_ir_instructions": 616,
+    "ir_instruction_delta": 287,
+    "binary_size_bloat_pct": 0.0
+  },
+  "total_loops_queried": 8,
+  "unroll_summary": {
+    "4": 4
+  },
+  "laya_interactions": [
+    {
+      "loop_query_id": 1,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.533344566822052,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 2,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.8711308240890503,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 3,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.8711308240890503,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 4,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.681209146976471,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 5,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.5823174118995667,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    },
+    {
+      "loop_query_id": 6,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.8711308240890503,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 7,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 1,
+        "confidence": 0.8711308240890503,
+        "spill_risk": 0.0,
+        "applied": false
+      }
+    },
+    {
+      "loop_query_id": 8,
+      "ir_snippet": "",
+      "output_decision": {
+        "predicted_factor": 4,
+        "confidence": 0.7110432386398315,
+        "spill_risk": 0.0,
+        "applied": true
+      }
+    }
+  ]
+}
