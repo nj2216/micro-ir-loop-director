@@ -2,6 +2,11 @@
 
 **Date:** 2026-11-27
 
+## Related Documents
+
+- [Academic paper draft](../PAPER_DRAFT.md)
+- [Publication draft](../laya-ir-director/PUBLISHABLE_DRAFT.md)
+
 ## Scope
 
 This report contains only results produced or verified during the corrected audit and training run. It excludes historical hardcoded speedups, synthetic ranking targets, mislabeled Transformer rows, and benchmark tables pooled across training and test kernels.
