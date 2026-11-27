@@ -1,0 +1,11 @@
+﻿{
+  "description": "VALIDATION KERNELS FOR HYPERPARAMETER TUNING, CHECKPOINTING, AND ABSTAIN THRESHOLDS",
+  "created_at": "2026-10-07T16:32:00Z",
+  "kernels": [
+    "linear-algebra/blas/symm",
+    "linear-algebra/blas/syr2k",
+    "linear-algebra/kernels/mvt",
+    "stencils/jacobi-1d",
+    "medley/deriche"
+  ]
+}

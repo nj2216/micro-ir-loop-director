@@ -1,0 +1,104 @@
+﻿{
+  "geomean_speedup": 1.23098676803239,
+  "noise_floor_pct": 7.65,
+  "regressions": [],
+  "compile_overhead_pct": 154.42511753601815,
+  "results": [
+    {
+      "kernel": "gemm",
+      "t_base": 0.338688,
+      "t_static": 0.3394745,
+      "t_rule": 0.338688,
+      "t_laya": 0.33286499999999997,
+      "t_oracle": 0.33286499999999997,
+      "t_fastmath": 0.338627,
+      "speedup": 1.0174935784777612,
+      "ulp": 0,
+      "status": "No Change"
+    },
+    {
+      "kernel": "3mm",
+      "t_base": 4.1945635,
+      "t_static": 2.059403,
+      "t_rule": 2.059403,
+      "t_laya": 2.0968685000000002,
+      "t_oracle": 2.059403,
+      "t_fastmath": 2.133004,
+      "speedup": 2.0003941591950087,
+      "ulp": 6,
+      "status": "Speedup"
+    },
+    {
+      "kernel": "atax",
+      "t_base": 0.004784,
+      "t_static": 0.0019845,
+      "t_rule": 0.0019845,
+      "t_laya": 0.0018615,
+      "t_oracle": 0.0018615,
+      "t_fastmath": 0.0019334999999999999,
+      "speedup": 2.5699704539349986,
+      "ulp": 4,
+      "status": "Speedup"
+    },
+    {
+      "kernel": "cholesky",
+      "t_base": 1.5058894999999999,
+      "t_static": 1.4831395,
+      "t_rule": 1.5058894999999999,
+      "t_laya": 1.4937235,
+      "t_oracle": 1.4969834999999998,
+      "t_fastmath": 1.4865599999999999,
+      "speedup": 1.008144747003043,
+      "ulp": 0,
+      "status": "No Change"
+    },
+    {
+      "kernel": "trisolv",
+      "t_base": 0.0023965,
+      "t_static": 0.002361,
+      "t_rule": 0.0023965,
+      "t_laya": 0.002338,
+      "t_oracle": 0.002361,
+      "t_fastmath": 0.0023794999999999997,
+      "speedup": 1.0250213857998292,
+      "ulp": 0,
+      "status": "No Change"
+    },
+    {
+      "kernel": "heat-3d",
+      "t_base": 1.3568385,
+      "t_static": 1.372944,
+      "t_rule": 1.3568385,
+      "t_laya": 1.397479,
+      "t_oracle": 1.372944,
+      "t_fastmath": 1.3253305,
+      "speedup": 0.9709187043240006,
+      "ulp": 0,
+      "status": "No Change"
+    },
+    {
+      "kernel": "jacobi-2d",
+      "t_base": 1.1948085000000002,
+      "t_static": 1.2276500000000001,
+      "t_rule": 1.1948085000000002,
+      "t_laya": 1.192656,
+      "t_oracle": 1.170295,
+      "t_fastmath": 1.2120675,
+      "speedup": 1.001804795347527,
+      "ulp": 0,
+      "status": "No Change"
+    },
+    {
+      "kernel": "correlation",
+      "t_base": 4.318331499999999,
+      "t_static": 4.154309,
+      "t_rule": 4.318331499999999,
+      "t_laya": 4.306119499999999,
+      "t_oracle": 4.330432,
+      "t_fastmath": 4.176169,
+      "speedup": 1.0028359640274729,
+      "ulp": 5,
+      "status": "No Change"
+    }
+  ]
+}

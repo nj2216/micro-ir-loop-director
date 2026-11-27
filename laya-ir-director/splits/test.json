@@ -1,0 +1,14 @@
+﻿{
+  "description": "FROZEN TEST KERNELS FOR STEP 9 EVALUATION - DO NOT MODIFY OR TUNE ON",
+  "created_at": "2026-10-07T16:32:00Z",
+  "kernels": [
+    "linear-algebra/blas/gemm",
+    "linear-algebra/kernels/3mm",
+    "linear-algebra/kernels/atax",
+    "linear-algebra/solvers/cholesky",
+    "linear-algebra/solvers/trisolv",
+    "stencils/heat-3d",
+    "stencils/jacobi-2d",
+    "datamining/correlation"
+  ]
+}

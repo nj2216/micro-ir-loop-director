@@ -1,0 +1,38 @@
+﻿{
+  "benchmark": "gesummv",
+  "timestamp": "2026-10-04T12:21:06.407167",
+  "execution_metrics": {
+    "dataset_scale": "MEDIUM_DATASET",
+    "baseline_time_sec": 0.000148,
+    "laya_time_sec": 0.000152,
+    "speedup": 0.9737,
+    "measurement_noise_std_pct": 5.51,
+    "baseline_ir_instructions": 181,
+    "laya_ir_instructions": 181,
+    "ir_instruction_delta": 0,
+    "baseline_binary_bytes": 17840,
+    "laya_binary_bytes": 17840,
+    "binary_size_delta_pct": 0.0
+  },
+  "total_loops_queried": 1,
+  "strategies_applied": [
+    "VF=1, IF=1, UF=1, TF=False"
+  ],
+  "strategy_summary": {
+    "VF=1, IF=1, UF=1, TF=False": 1
+  },
+  "laya_interactions": [
+    {
+      "loop_query_id": 1,
+      "payload": {},
+      "strategy": "VF=1, IF=1, UF=1, TF=False",
+      "vector_width": 1,
+      "interleave": 1,
+      "unroll": 1,
+      "tail_folded": false,
+      "tail_folded_applied": false,
+      "confidence": 0.943627,
+      "applied": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+﻿[
+  {
+    "kernel": "2mm",
+    "status": "OK",
+    "total_elements": 3200,
+    "max_ulp_laya": 5,
+    "max_ulp_static": 5,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "3mm",
+    "status": "OK",
+    "total_elements": 2800,
+    "max_ulp_laya": 6,
+    "max_ulp_static": 6,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "gemm",
+    "status": "OK",
+    "total_elements": 4200,
+    "max_ulp_laya": 0,
+    "max_ulp_static": 0,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "heat-3d",
+    "status": "OK",
+    "total_elements": 8000,
+    "max_ulp_laya": 0,
+    "max_ulp_static": 0,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "jacobi-2d",
+    "status": "OK",
+    "total_elements": 8100,
+    "max_ulp_laya": 0,
+    "max_ulp_static": 0,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "correlation",
+    "status": "OK",
+    "total_elements": 6400,
+    "max_ulp_laya": 5,
+    "max_ulp_static": 5,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "atax",
+    "status": "OK",
+    "total_elements": 124,
+    "max_ulp_laya": 4,
+    "max_ulp_static": 4,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "bicg",
+    "status": "OK",
+    "total_elements": 240,
+    "max_ulp_laya": 0,
+    "max_ulp_static": 0,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "trisolv",
+    "status": "OK",
+    "total_elements": 119,
+    "max_ulp_laya": 0,
+    "max_ulp_static": 0,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "mvt",
+    "status": "OK",
+    "total_elements": 240,
+    "max_ulp_laya": 5,
+    "max_ulp_static": 5,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "cholesky",
+    "status": "OK",
+    "total_elements": 7260,
+    "max_ulp_laya": 0,
+    "max_ulp_static": 0,
+    "divergent_elements": 0
+  },
+  {
+    "kernel": "doitgen",
+    "status": "OK",
+    "total_elements": 15000,
+    "max_ulp_laya": 0,
+    "max_ulp_static": 0,
+    "divergent_elements": 0
+  }
+]

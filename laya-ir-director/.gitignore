@@ -1,0 +1,13 @@
+build/
+*.so
+__pycache__/
+*.pyc
+third_party/onnxruntime-linux-x64-1.20.1
+*.safetensors
+*.onnx.data
+models/modernbert_base/
+models/modernbert_rlcd*.pt
+summary_rlcd.json
+polybench
+
+.vscode/settings.json

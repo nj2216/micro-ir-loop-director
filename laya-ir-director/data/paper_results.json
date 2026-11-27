@@ -1,0 +1,1656 @@
+﻿{
+  "metadata": {
+    "timestamp": "2026-10-21T15:44:06Z",
+    "trials": 5,
+    "core": 2,
+    "clang": "/home/jeevan/miniforge3/envs/micro-ir-llvm-loop-director/bin/clang",
+    "plugin": "/home/jeevan/micro-ir-llvm-loop-director/canonical-micro-ir-loop-director/build/MicroIRLoopDirectorRLCD.so",
+    "primary_gate": "0.01"
+  },
+  "gate_summaries": {
+    "0.01": {
+      "gate": 0.01,
+      "coverage_pct": 100.0,
+      "geomean_speedup": 2.136559670134479,
+      "max_speedup": 4.275154004106776,
+      "regressions": 1,
+      "total_evaluated": 8,
+      "applied_count": 8
+    },
+    "0.08": {
+      "gate": 0.083,
+      "coverage_pct": 100.0,
+      "geomean_speedup": 0.9801983203120213,
+      "max_speedup": 1.0199882422104645,
+      "regressions": 3,
+      "total_evaluated": 8,
+      "applied_count": 8
+    },
+    "0.09": {
+      "gate": 0.089,
+      "coverage_pct": 100.0,
+      "geomean_speedup": 0.9821024014163102,
+      "max_speedup": 1.018142696464375,
+      "regressions": 2,
+      "total_evaluated": 8,
+      "applied_count": 8
+    },
+    "0.20": {
+      "gate": 0.2,
+      "coverage_pct": 0.0,
+      "geomean_speedup": 1.0,
+      "max_speedup": 1.0,
+      "regressions": 0,
+      "total_evaluated": 8,
+      "applied_count": 0
+    },
+    "0.30": {
+      "gate": 0.3,
+      "coverage_pct": 0.0,
+      "geomean_speedup": 1.0,
+      "max_speedup": 1.0,
+      "regressions": 0,
+      "total_evaluated": 8,
+      "applied_count": 0
+    },
+    "0.90": {
+      "gate": 0.9,
+      "coverage_pct": 0.0,
+      "geomean_speedup": 1.0,
+      "max_speedup": 1.0,
+      "regressions": 0,
+      "total_evaluated": 8,
+      "applied_count": 0
+    }
+  },
+  "main_speedup_table": [
+    {
+      "benchmark": "2mm",
+      "category": "Linear Algebra",
+      "time_o3_sec": 0.012878,
+      "std_o3_sec": 2.369472515139197e-05,
+      "time_rlcd_sec": 0.003214,
+      "std_rlcd_sec": 2.119433886678223e-05,
+      "speedup": 4.006845052893591,
+      "delta_ir": 1184,
+      "delta_bin_pct": 54.35244161358811,
+      "action": "APPLIED",
+      "confidence": 0.08629014285714286
+    },
+    {
+      "benchmark": "3mm",
+      "category": "Linear Algebra",
+      "time_o3_sec": 0.02082,
+      "std_o3_sec": 0.00013183717229977294,
+      "time_rlcd_sec": 0.00487,
+      "std_rlcd_sec": 0.0006248625448848729,
+      "speedup": 4.275154004106776,
+      "delta_ir": 1569,
+      "delta_bin_pct": 54.35244161358811,
+      "action": "APPLIED",
+      "confidence": 0.08631951125
+    },
+    {
+      "benchmark": "atax",
+      "category": "Linear Algebra",
+      "time_o3_sec": 0.000218,
+      "std_o3_sec": 3.2064934118129734e-05,
+      "time_rlcd_sec": 0.000102,
+      "std_rlcd_sec": 1.6436544649043486e-05,
+      "speedup": 2.1372549019607843,
+      "delta_ir": 263,
+      "delta_bin_pct": 0.0,
+      "action": "APPLIED",
+      "confidence": 0.083906832
+    },
+    {
+      "benchmark": "gemm",
+      "category": "Linear Algebra",
+      "time_o3_sec": 0.001444,
+      "std_o3_sec": 0.00018857719904590798,
+      "time_rlcd_sec": 0.001524,
+      "std_rlcd_sec": 0.00014152399089906978,
+      "speedup": 0.9475065616797901,
+      "delta_ir": 92,
+      "delta_bin_pct": 27.176220806794056,
+      "action": "APPLIED",
+      "confidence": 0.08703479666666665
+    },
+    {
+      "benchmark": "doitgen",
+      "category": "Linear Algebra",
+      "time_o3_sec": 0.003753,
+      "std_o3_sec": 0.0005814115237936036,
+      "time_rlcd_sec": 0.001561,
+      "std_rlcd_sec": 0.0003938002539359263,
+      "speedup": 2.404228058936579,
+      "delta_ir": 1552,
+      "delta_bin_pct": 54.35244161358811,
+      "action": "APPLIED",
+      "confidence": 0.08438637
+    },
+    {
+      "benchmark": "bicg",
+      "category": "Linear Algebra",
+      "time_o3_sec": 0.000377,
+      "std_o3_sec": 2.6102873405048723e-05,
+      "time_rlcd_sec": 0.000384,
+      "std_rlcd_sec": 5.779965397820303e-05,
+      "speedup": 0.9817708333333333,
+      "delta_ir": 139,
+      "delta_bin_pct": 0.0,
+      "action": "APPLIED",
+      "confidence": 0.081734574
+    },
+    {
+      "benchmark": "gemver",
+      "category": "Linear Algebra",
+      "time_o3_sec": 0.000406,
+      "std_o3_sec": 1.1541230437002808e-05,
+      "time_rlcd_sec": 0.000179,
+      "std_rlcd_sec": 3.826225293941797e-06,
+      "speedup": 2.2681564245810057,
+      "delta_ir": 809,
+      "delta_bin_pct": 27.176220806794056,
+      "action": "APPLIED",
+      "confidence": 0.08461985333333333
+    },
+    {
+      "benchmark": "mvt",
+      "category": "Linear Algebra",
+      "time_o3_sec": 0.000325,
+      "std_o3_sec": 4.580654975000847e-05,
+      "time_rlcd_sec": 0.000139,
+      "std_rlcd_sec": 3.350462654619508e-05,
+      "speedup": 2.338129496402878,
+      "delta_ir": 667,
+      "delta_bin_pct": 27.176220806794056,
+      "action": "APPLIED",
+      "confidence": 0.08883408200000001
+    }
+  ],
+  "kernel_details": [
+    {
+      "benchmark": "2mm",
+      "category": "Linear Algebra",
+      "source": "linear-algebra/kernels/2mm/2mm.c",
+      "o3": {
+        "time_sec": 0.012878,
+        "std_sec": 2.369472515139197e-05,
+        "jitter_pct": 0.18399382785674773,
+        "ir_count": 251,
+        "bin_size": 15072,
+        "raw_times": [
+          0.012933,
+          0.012872,
+          0.012878,
+          0.012882,
+          0.012868
+        ]
+      },
+      "gates": {
+        "0.01": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.003214,
+          "std_sec": 2.119433886678223e-05,
+          "jitter_pct": 0.6594380481263918,
+          "speedup": 4.006845052893591,
+          "delta_ir": 1184,
+          "delta_bin_pct": 54.35244161358811,
+          "confidence": 0.08629014285714286,
+          "raw_times": [
+            0.003209,
+            0.003167,
+            0.00323,
+            0.003215,
+            0.003214
+          ]
+        },
+        "0.08": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.01283,
+          "std_sec": 0.0004680843513726986,
+          "jitter_pct": 3.648358155671852,
+          "speedup": 1.0037412314886984,
+          "delta_ir": 201,
+          "delta_bin_pct": 27.176220806794056,
+          "confidence": 0.08629014285714286,
+          "raw_times": [
+            0.013972,
+            0.01283,
+            0.012833,
+            0.012781,
+            0.01277
+          ]
+        },
+        "0.09": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.013139,
+          "std_sec": 0.0004106758332310288,
+          "jitter_pct": 3.125624729667622,
+          "speedup": 0.9801354745414416,
+          "delta_ir": 42,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08629014285714286,
+          "raw_times": [
+            0.014126,
+            0.013139,
+            0.01306,
+            0.013043,
+            0.01319
+          ]
+        },
+        "0.20": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.012878,
+          "std_sec": 2.369472515139197e-05,
+          "jitter_pct": 0.18399382785674773,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08629014285714286,
+          "raw_times": [
+            0.012933,
+            0.012872,
+            0.012878,
+            0.012882,
+            0.012868
+          ]
+        },
+        "0.30": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.012878,
+          "std_sec": 2.369472515139197e-05,
+          "jitter_pct": 0.18399382785674773,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08629014285714286,
+          "raw_times": [
+            0.012933,
+            0.012872,
+            0.012878,
+            0.012882,
+            0.012868
+          ]
+        },
+        "0.90": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.012878,
+          "std_sec": 2.369472515139197e-05,
+          "jitter_pct": 0.18399382785674773,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08629014285714286,
+          "raw_times": [
+            0.012933,
+            0.012872,
+            0.012878,
+            0.012882,
+            0.012868
+          ]
+        }
+      }
+    },
+    {
+      "benchmark": "3mm",
+      "category": "Linear Algebra",
+      "source": "linear-algebra/kernels/3mm/3mm.c",
+      "o3": {
+        "time_sec": 0.02082,
+        "std_sec": 0.00013183717229977294,
+        "jitter_pct": 0.6332236902006384,
+        "ir_count": 283,
+        "bin_size": 15072,
+        "raw_times": [
+          0.020825,
+          0.02082,
+          0.020585,
+          0.020642,
+          0.020946
+        ]
+      },
+      "gates": {
+        "0.01": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.00487,
+          "std_sec": 0.0006248625448848729,
+          "jitter_pct": 12.83085307771813,
+          "speedup": 4.275154004106776,
+          "delta_ir": 1569,
+          "delta_bin_pct": 54.35244161358811,
+          "confidence": 0.08631951125,
+          "raw_times": [
+            0.006395,
+            0.004789,
+            0.00487,
+            0.004872,
+            0.004809
+          ]
+        },
+        "0.08": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.020412,
+          "std_sec": 0.0005903675465335128,
+          "jitter_pct": 2.892257233654286,
+          "speedup": 1.0199882422104645,
+          "delta_ir": 235,
+          "delta_bin_pct": 27.176220806794056,
+          "confidence": 0.08631951125,
+          "raw_times": [
+            0.021903,
+            0.020393,
+            0.02039,
+            0.020412,
+            0.020539
+          ]
+        },
+        "0.09": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.020449,
+          "std_sec": 7.812656398434431e-05,
+          "jitter_pct": 0.3820556701273623,
+          "speedup": 1.018142696464375,
+          "delta_ir": 56,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08631951125,
+          "raw_times": [
+            0.020449,
+            0.020494,
+            0.020519,
+            0.020316,
+            0.020358
+          ]
+        },
+        "0.20": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.02082,
+          "std_sec": 0.00013183717229977294,
+          "jitter_pct": 0.6332236902006384,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08631951125,
+          "raw_times": [
+            0.020825,
+            0.02082,
+            0.020585,
+            0.020642,
+            0.020946
+          ]
+        },
+        "0.30": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.02082,
+          "std_sec": 0.00013183717229977294,
+          "jitter_pct": 0.6332236902006384,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08631951125,
+          "raw_times": [
+            0.020825,
+            0.02082,
+            0.020585,
+            0.020642,
+            0.020946
+          ]
+        },
+        "0.90": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.02082,
+          "std_sec": 0.00013183717229977294,
+          "jitter_pct": 0.6332236902006384,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08631951125,
+          "raw_times": [
+            0.020825,
+            0.02082,
+            0.020585,
+            0.020642,
+            0.020946
+          ]
+        }
+      }
+    },
+    {
+      "benchmark": "atax",
+      "category": "Linear Algebra",
+      "source": "linear-algebra/kernels/atax/atax.c",
+      "o3": {
+        "time_sec": 0.000218,
+        "std_sec": 3.2064934118129734e-05,
+        "jitter_pct": 14.70868537528887,
+        "ir_count": 198,
+        "bin_size": 15080,
+        "raw_times": [
+          0.000288,
+          0.000248,
+          0.000218,
+          0.000212,
+          0.000198
+        ]
+      },
+      "gates": {
+        "0.01": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000102,
+          "std_sec": 1.6436544649043486e-05,
+          "jitter_pct": 16.114259459846554,
+          "speedup": 2.1372549019607843,
+          "delta_ir": 263,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.083906832,
+          "raw_times": [
+            0.000133,
+            0.0001,
+            8.2e-05,
+            0.000107,
+            0.000102
+          ]
+        },
+        "0.08": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000237,
+          "std_sec": 2.5573423705088848e-05,
+          "jitter_pct": 10.79047413716829,
+          "speedup": 0.9198312236286921,
+          "delta_ir": 120,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.083906832,
+          "raw_times": [
+            0.000237,
+            0.000217,
+            0.000237,
+            0.000232,
+            0.000292
+          ]
+        },
+        "0.09": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000237,
+          "std_sec": 2.9035151110335215e-05,
+          "jitter_pct": 12.251118611955787,
+          "speedup": 0.9198312236286921,
+          "delta_ir": 5,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.083906832,
+          "raw_times": [
+            0.000267,
+            0.000279,
+            0.000237,
+            0.000233,
+            0.000196
+          ]
+        },
+        "0.20": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000218,
+          "std_sec": 3.2064934118129734e-05,
+          "jitter_pct": 14.70868537528887,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.083906832,
+          "raw_times": [
+            0.000288,
+            0.000248,
+            0.000218,
+            0.000212,
+            0.000198
+          ]
+        },
+        "0.30": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000218,
+          "std_sec": 3.2064934118129734e-05,
+          "jitter_pct": 14.70868537528887,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.083906832,
+          "raw_times": [
+            0.000288,
+            0.000248,
+            0.000218,
+            0.000212,
+            0.000198
+          ]
+        },
+        "0.90": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000218,
+          "std_sec": 3.2064934118129734e-05,
+          "jitter_pct": 14.70868537528887,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.083906832,
+          "raw_times": [
+            0.000288,
+            0.000248,
+            0.000218,
+            0.000212,
+            0.000198
+          ]
+        }
+      }
+    },
+    {
+      "benchmark": "gemm",
+      "category": "Linear Algebra",
+      "source": "linear-algebra/blas/gemm/gemm.c",
+      "o3": {
+        "time_sec": 0.001444,
+        "std_sec": 0.00018857719904590798,
+        "jitter_pct": 13.059362814813571,
+        "ir_count": 480,
+        "bin_size": 15072,
+        "raw_times": [
+          0.001506,
+          0.001911,
+          0.001444,
+          0.001435,
+          0.001403
+        ]
+      },
+      "gates": {
+        "0.01": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.001524,
+          "std_sec": 0.00014152399089906978,
+          "jitter_pct": 9.286351108862846,
+          "speedup": 0.9475065616797901,
+          "delta_ir": 92,
+          "delta_bin_pct": 27.176220806794056,
+          "confidence": 0.08703479666666665,
+          "raw_times": [
+            0.00187,
+            0.001487,
+            0.001515,
+            0.001524,
+            0.001642
+          ]
+        },
+        "0.08": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.001498,
+          "std_sec": 0.0001227664449269425,
+          "jitter_pct": 8.195356804201769,
+          "speedup": 0.9639519359145527,
+          "delta_ir": 229,
+          "delta_bin_pct": 27.176220806794056,
+          "confidence": 0.08703479666666665,
+          "raw_times": [
+            0.001628,
+            0.001498,
+            0.001748,
+            0.001435,
+            0.001431
+          ]
+        },
+        "0.09": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.001473,
+          "std_sec": 0.00012161348609426505,
+          "jitter_pct": 8.256176924254246,
+          "speedup": 0.9803122878479295,
+          "delta_ir": 5,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08703479666666665,
+          "raw_times": [
+            0.001756,
+            0.001473,
+            0.001415,
+            0.001455,
+            0.001558
+          ]
+        },
+        "0.20": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.001444,
+          "std_sec": 0.00018857719904590798,
+          "jitter_pct": 13.059362814813571,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08703479666666665,
+          "raw_times": [
+            0.001506,
+            0.001911,
+            0.001444,
+            0.001435,
+            0.001403
+          ]
+        },
+        "0.30": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.001444,
+          "std_sec": 0.00018857719904590798,
+          "jitter_pct": 13.059362814813571,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08703479666666665,
+          "raw_times": [
+            0.001506,
+            0.001911,
+            0.001444,
+            0.001435,
+            0.001403
+          ]
+        },
+        "0.90": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.001444,
+          "std_sec": 0.00018857719904590798,
+          "jitter_pct": 13.059362814813571,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08703479666666665,
+          "raw_times": [
+            0.001506,
+            0.001911,
+            0.001444,
+            0.001435,
+            0.001403
+          ]
+        }
+      }
+    },
+    {
+      "benchmark": "doitgen",
+      "category": "Linear Algebra",
+      "source": "linear-algebra/kernels/doitgen/doitgen.c",
+      "o3": {
+        "time_sec": 0.003753,
+        "std_sec": 0.0005814115237936036,
+        "jitter_pct": 15.491913770146649,
+        "ir_count": 425,
+        "bin_size": 15072,
+        "raw_times": [
+          0.003715,
+          0.003753,
+          0.003701,
+          0.003789,
+          0.005191
+        ]
+      },
+      "gates": {
+        "0.01": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.001561,
+          "std_sec": 0.0003938002539359263,
+          "jitter_pct": 25.227434589104824,
+          "speedup": 2.404228058936579,
+          "delta_ir": 1552,
+          "delta_bin_pct": 54.35244161358811,
+          "confidence": 0.08438637,
+          "raw_times": [
+            0.0025,
+            0.001605,
+            0.001561,
+            0.0015,
+            0.001437
+          ]
+        },
+        "0.08": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.003746,
+          "std_sec": 7.057875034314493e-05,
+          "jitter_pct": 1.8841097261918027,
+          "speedup": 1.0018686599038973,
+          "delta_ir": 66,
+          "delta_bin_pct": 27.176220806794056,
+          "confidence": 0.08438637,
+          "raw_times": [
+            0.003897,
+            0.003829,
+            0.003706,
+            0.003746,
+            0.003733
+          ]
+        },
+        "0.09": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.003782,
+          "std_sec": 0.0006336180552983005,
+          "jitter_pct": 16.753518119997366,
+          "speedup": 0.9923320994182971,
+          "delta_ir": 64,
+          "delta_bin_pct": 27.176220806794056,
+          "confidence": 0.08438637,
+          "raw_times": [
+            0.005316,
+            0.003792,
+            0.003655,
+            0.003782,
+            0.003718
+          ]
+        },
+        "0.20": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.003753,
+          "std_sec": 0.0005814115237936036,
+          "jitter_pct": 15.491913770146649,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08438637,
+          "raw_times": [
+            0.003715,
+            0.003753,
+            0.003701,
+            0.003789,
+            0.005191
+          ]
+        },
+        "0.30": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.003753,
+          "std_sec": 0.0005814115237936036,
+          "jitter_pct": 15.491913770146649,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08438637,
+          "raw_times": [
+            0.003715,
+            0.003753,
+            0.003701,
+            0.003789,
+            0.005191
+          ]
+        },
+        "0.90": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.003753,
+          "std_sec": 0.0005814115237936036,
+          "jitter_pct": 15.491913770146649,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08438637,
+          "raw_times": [
+            0.003715,
+            0.003753,
+            0.003701,
+            0.003789,
+            0.005191
+          ]
+        }
+      }
+    },
+    {
+      "benchmark": "bicg",
+      "category": "Linear Algebra",
+      "source": "linear-algebra/kernels/bicg/bicg.c",
+      "o3": {
+        "time_sec": 0.000377,
+        "std_sec": 2.6102873405048723e-05,
+        "jitter_pct": 6.923839099482419,
+        "ir_count": 169,
+        "bin_size": 15080,
+        "raw_times": [
+          0.000394,
+          0.000377,
+          0.000443,
+          0.000374,
+          0.000376
+        ]
+      },
+      "gates": {
+        "0.01": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000384,
+          "std_sec": 5.779965397820303e-05,
+          "jitter_pct": 15.051993223490372,
+          "speedup": 0.9817708333333333,
+          "delta_ir": 139,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.081734574,
+          "raw_times": [
+            0.000524,
+            0.000372,
+            0.000372,
+            0.000384,
+            0.000428
+          ]
+        },
+        "0.08": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000377,
+          "std_sec": 2.332380757938114e-06,
+          "jitter_pct": 0.6186686360578552,
+          "speedup": 1.0,
+          "delta_ir": 10,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.081734574,
+          "raw_times": [
+            0.000373,
+            0.000379,
+            0.000377,
+            0.000375,
+            0.000379
+          ]
+        },
+        "0.09": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000373,
+          "std_sec": 5.136769412772973e-05,
+          "jitter_pct": 13.77149976614738,
+          "speedup": 1.0107238605898123,
+          "delta_ir": 10,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.081734574,
+          "raw_times": [
+            0.000503,
+            0.000372,
+            0.000373,
+            0.000372,
+            0.000383
+          ]
+        },
+        "0.20": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000377,
+          "std_sec": 2.6102873405048723e-05,
+          "jitter_pct": 6.923839099482419,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.081734574,
+          "raw_times": [
+            0.000394,
+            0.000377,
+            0.000443,
+            0.000374,
+            0.000376
+          ]
+        },
+        "0.30": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000377,
+          "std_sec": 2.6102873405048723e-05,
+          "jitter_pct": 6.923839099482419,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.081734574,
+          "raw_times": [
+            0.000394,
+            0.000377,
+            0.000443,
+            0.000374,
+            0.000376
+          ]
+        },
+        "0.90": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000377,
+          "std_sec": 2.6102873405048723e-05,
+          "jitter_pct": 6.923839099482419,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.081734574,
+          "raw_times": [
+            0.000394,
+            0.000377,
+            0.000443,
+            0.000374,
+            0.000376
+          ]
+        }
+      }
+    },
+    {
+      "benchmark": "gemver",
+      "category": "Linear Algebra",
+      "source": "linear-algebra/blas/gemver/gemver.c",
+      "o3": {
+        "time_sec": 0.000406,
+        "std_sec": 1.1541230437002808e-05,
+        "jitter_pct": 2.8426675953208886,
+        "ir_count": 289,
+        "bin_size": 15072,
+        "raw_times": [
+          0.000411,
+          0.000405,
+          0.0004,
+          0.000406,
+          0.000433
+        ]
+      },
+      "gates": {
+        "0.01": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000179,
+          "std_sec": 3.826225293941797e-06,
+          "jitter_pct": 2.1375560301350824,
+          "speedup": 2.2681564245810057,
+          "delta_ir": 809,
+          "delta_bin_pct": 27.176220806794056,
+          "confidence": 0.08461985333333333,
+          "raw_times": [
+            0.000188,
+            0.00018,
+            0.000179,
+            0.000179,
+            0.000177
+          ]
+        },
+        "0.08": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000436,
+          "std_sec": 2.7565195446432084e-05,
+          "jitter_pct": 6.32229253358534,
+          "speedup": 0.9311926605504587,
+          "delta_ir": 75,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08461985333333333,
+          "raw_times": [
+            0.000437,
+            0.000436,
+            0.000455,
+            0.000401,
+            0.000379
+          ]
+        },
+        "0.09": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000426,
+          "std_sec": 2.757970268150113e-05,
+          "jitter_pct": 6.474108610681016,
+          "speedup": 0.9530516431924883,
+          "delta_ir": 41,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08461985333333333,
+          "raw_times": [
+            0.000426,
+            0.000388,
+            0.000444,
+            0.000436,
+            0.000374
+          ]
+        },
+        "0.20": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000406,
+          "std_sec": 1.1541230437002808e-05,
+          "jitter_pct": 2.8426675953208886,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08461985333333333,
+          "raw_times": [
+            0.000411,
+            0.000405,
+            0.0004,
+            0.000406,
+            0.000433
+          ]
+        },
+        "0.30": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000406,
+          "std_sec": 1.1541230437002808e-05,
+          "jitter_pct": 2.8426675953208886,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08461985333333333,
+          "raw_times": [
+            0.000411,
+            0.000405,
+            0.0004,
+            0.000406,
+            0.000433
+          ]
+        },
+        "0.90": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000406,
+          "std_sec": 1.1541230437002808e-05,
+          "jitter_pct": 2.8426675953208886,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08461985333333333,
+          "raw_times": [
+            0.000411,
+            0.000405,
+            0.0004,
+            0.000406,
+            0.000433
+          ]
+        }
+      }
+    },
+    {
+      "benchmark": "mvt",
+      "category": "Linear Algebra",
+      "source": "linear-algebra/kernels/mvt/mvt.c",
+      "o3": {
+        "time_sec": 0.000325,
+        "std_sec": 4.580654975000847e-05,
+        "jitter_pct": 14.094323000002607,
+        "ir_count": 170,
+        "bin_size": 15072,
+        "raw_times": [
+          0.00043,
+          0.000316,
+          0.000312,
+          0.00038,
+          0.000325
+        ]
+      },
+      "gates": {
+        "0.01": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000139,
+          "std_sec": 3.350462654619508e-05,
+          "jitter_pct": 24.104047874960493,
+          "speedup": 2.338129496402878,
+          "delta_ir": 667,
+          "delta_bin_pct": 27.176220806794056,
+          "confidence": 0.08883408200000001,
+          "raw_times": [
+            0.000223,
+            0.000137,
+            0.000135,
+            0.00015,
+            0.000139
+          ]
+        },
+        "0.08": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000323,
+          "std_sec": 0.00011691466973823258,
+          "jitter_pct": 36.19649217901937,
+          "speedup": 1.0061919504643964,
+          "delta_ir": 44,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08883408200000001,
+          "raw_times": [
+            0.000619,
+            0.000316,
+            0.000323,
+            0.000318,
+            0.000362
+          ]
+        },
+        "0.09": {
+          "applied": true,
+          "action": "APPLIED",
+          "time_sec": 0.000323,
+          "std_sec": 2.7302747114530422e-05,
+          "jitter_pct": 8.452862883755548,
+          "speedup": 1.0061919504643964,
+          "delta_ir": 44,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08883408200000001,
+          "raw_times": [
+            0.000326,
+            0.000311,
+            0.000385,
+            0.000323,
+            0.000313
+          ]
+        },
+        "0.20": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000325,
+          "std_sec": 4.580654975000847e-05,
+          "jitter_pct": 14.094323000002607,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08883408200000001,
+          "raw_times": [
+            0.00043,
+            0.000316,
+            0.000312,
+            0.00038,
+            0.000325
+          ]
+        },
+        "0.30": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000325,
+          "std_sec": 4.580654975000847e-05,
+          "jitter_pct": 14.094323000002607,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08883408200000001,
+          "raw_times": [
+            0.00043,
+            0.000316,
+            0.000312,
+            0.00038,
+            0.000325
+          ]
+        },
+        "0.90": {
+          "applied": false,
+          "action": "ABSTAINED",
+          "time_sec": 0.000325,
+          "std_sec": 4.580654975000847e-05,
+          "jitter_pct": 14.094323000002607,
+          "speedup": 1.0,
+          "delta_ir": 0,
+          "delta_bin_pct": 0.0,
+          "confidence": 0.08883408200000001,
+          "raw_times": [
+            0.00043,
+            0.000316,
+            0.000312,
+            0.00038,
+            0.000325
+          ]
+        }
+      }
+    }
+  ],
+  "calibration_data": [
+    {
+      "benchmark": "2mm",
+      "gate": 0.01,
+      "confidence": 0.08629014285714286,
+      "speedup": 4.006845052893591,
+      "success": true
+    },
+    {
+      "benchmark": "3mm",
+      "gate": 0.01,
+      "confidence": 0.08631951125,
+      "speedup": 4.275154004106776,
+      "success": true
+    },
+    {
+      "benchmark": "atax",
+      "gate": 0.01,
+      "confidence": 0.083906832,
+      "speedup": 2.1372549019607843,
+      "success": true
+    },
+    {
+      "benchmark": "gemm",
+      "gate": 0.01,
+      "confidence": 0.08703479666666665,
+      "speedup": 0.9475065616797901,
+      "success": false
+    },
+    {
+      "benchmark": "doitgen",
+      "gate": 0.01,
+      "confidence": 0.08438637,
+      "speedup": 2.404228058936579,
+      "success": true
+    },
+    {
+      "benchmark": "bicg",
+      "gate": 0.01,
+      "confidence": 0.081734574,
+      "speedup": 0.9817708333333333,
+      "success": false
+    },
+    {
+      "benchmark": "gemver",
+      "gate": 0.01,
+      "confidence": 0.08461985333333333,
+      "speedup": 2.2681564245810057,
+      "success": true
+    },
+    {
+      "benchmark": "mvt",
+      "gate": 0.01,
+      "confidence": 0.08883408200000001,
+      "speedup": 2.338129496402878,
+      "success": true
+    },
+    {
+      "benchmark": "2mm",
+      "gate": 0.083,
+      "confidence": 0.08629014285714286,
+      "speedup": 1.0037412314886984,
+      "success": false
+    },
+    {
+      "benchmark": "3mm",
+      "gate": 0.083,
+      "confidence": 0.08631951125,
+      "speedup": 1.0199882422104645,
+      "success": false
+    },
+    {
+      "benchmark": "atax",
+      "gate": 0.083,
+      "confidence": 0.083906832,
+      "speedup": 0.9198312236286921,
+      "success": false
+    },
+    {
+      "benchmark": "gemm",
+      "gate": 0.083,
+      "confidence": 0.08703479666666665,
+      "speedup": 0.9639519359145527,
+      "success": false
+    },
+    {
+      "benchmark": "doitgen",
+      "gate": 0.083,
+      "confidence": 0.08438637,
+      "speedup": 1.0018686599038973,
+      "success": false
+    },
+    {
+      "benchmark": "bicg",
+      "gate": 0.083,
+      "confidence": 0.081734574,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "gemver",
+      "gate": 0.083,
+      "confidence": 0.08461985333333333,
+      "speedup": 0.9311926605504587,
+      "success": false
+    },
+    {
+      "benchmark": "mvt",
+      "gate": 0.083,
+      "confidence": 0.08883408200000001,
+      "speedup": 1.0061919504643964,
+      "success": false
+    },
+    {
+      "benchmark": "2mm",
+      "gate": 0.085,
+      "confidence": 0.08629014285714286,
+      "speedup": 0.9801354745414416,
+      "success": false
+    },
+    {
+      "benchmark": "3mm",
+      "gate": 0.085,
+      "confidence": 0.08631951125,
+      "speedup": 1.018142696464375,
+      "success": false
+    },
+    {
+      "benchmark": "atax",
+      "gate": 0.085,
+      "confidence": 0.083906832,
+      "speedup": 0.9198312236286921,
+      "success": false
+    },
+    {
+      "benchmark": "gemm",
+      "gate": 0.085,
+      "confidence": 0.08703479666666665,
+      "speedup": 0.9803122878479295,
+      "success": false
+    },
+    {
+      "benchmark": "doitgen",
+      "gate": 0.085,
+      "confidence": 0.08438637,
+      "speedup": 0.9923320994182971,
+      "success": false
+    },
+    {
+      "benchmark": "bicg",
+      "gate": 0.085,
+      "confidence": 0.081734574,
+      "speedup": 1.0107238605898123,
+      "success": false
+    },
+    {
+      "benchmark": "gemver",
+      "gate": 0.085,
+      "confidence": 0.08461985333333333,
+      "speedup": 0.9530516431924883,
+      "success": false
+    },
+    {
+      "benchmark": "mvt",
+      "gate": 0.085,
+      "confidence": 0.08883408200000001,
+      "speedup": 1.0061919504643964,
+      "success": false
+    },
+    {
+      "benchmark": "2mm",
+      "gate": 0.087,
+      "confidence": 0.08629014285714286,
+      "speedup": 0.9801354745414416,
+      "success": false
+    },
+    {
+      "benchmark": "3mm",
+      "gate": 0.087,
+      "confidence": 0.08631951125,
+      "speedup": 1.018142696464375,
+      "success": false
+    },
+    {
+      "benchmark": "atax",
+      "gate": 0.087,
+      "confidence": 0.083906832,
+      "speedup": 0.9198312236286921,
+      "success": false
+    },
+    {
+      "benchmark": "gemm",
+      "gate": 0.087,
+      "confidence": 0.08703479666666665,
+      "speedup": 0.9803122878479295,
+      "success": false
+    },
+    {
+      "benchmark": "doitgen",
+      "gate": 0.087,
+      "confidence": 0.08438637,
+      "speedup": 0.9923320994182971,
+      "success": false
+    },
+    {
+      "benchmark": "bicg",
+      "gate": 0.087,
+      "confidence": 0.081734574,
+      "speedup": 1.0107238605898123,
+      "success": false
+    },
+    {
+      "benchmark": "gemver",
+      "gate": 0.087,
+      "confidence": 0.08461985333333333,
+      "speedup": 0.9530516431924883,
+      "success": false
+    },
+    {
+      "benchmark": "mvt",
+      "gate": 0.087,
+      "confidence": 0.08883408200000001,
+      "speedup": 1.0061919504643964,
+      "success": false
+    },
+    {
+      "benchmark": "2mm",
+      "gate": 0.089,
+      "confidence": 0.08629014285714286,
+      "speedup": 0.9801354745414416,
+      "success": false
+    },
+    {
+      "benchmark": "3mm",
+      "gate": 0.089,
+      "confidence": 0.08631951125,
+      "speedup": 1.018142696464375,
+      "success": false
+    },
+    {
+      "benchmark": "atax",
+      "gate": 0.089,
+      "confidence": 0.083906832,
+      "speedup": 0.9198312236286921,
+      "success": false
+    },
+    {
+      "benchmark": "gemm",
+      "gate": 0.089,
+      "confidence": 0.08703479666666665,
+      "speedup": 0.9803122878479295,
+      "success": false
+    },
+    {
+      "benchmark": "doitgen",
+      "gate": 0.089,
+      "confidence": 0.08438637,
+      "speedup": 0.9923320994182971,
+      "success": false
+    },
+    {
+      "benchmark": "bicg",
+      "gate": 0.089,
+      "confidence": 0.081734574,
+      "speedup": 1.0107238605898123,
+      "success": false
+    },
+    {
+      "benchmark": "gemver",
+      "gate": 0.089,
+      "confidence": 0.08461985333333333,
+      "speedup": 0.9530516431924883,
+      "success": false
+    },
+    {
+      "benchmark": "mvt",
+      "gate": 0.089,
+      "confidence": 0.08883408200000001,
+      "speedup": 1.0061919504643964,
+      "success": false
+    },
+    {
+      "benchmark": "2mm",
+      "gate": 0.2,
+      "confidence": 0.08629014285714286,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "3mm",
+      "gate": 0.2,
+      "confidence": 0.08631951125,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "atax",
+      "gate": 0.2,
+      "confidence": 0.083906832,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "gemm",
+      "gate": 0.2,
+      "confidence": 0.08703479666666665,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "doitgen",
+      "gate": 0.2,
+      "confidence": 0.08438637,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "bicg",
+      "gate": 0.2,
+      "confidence": 0.081734574,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "gemver",
+      "gate": 0.2,
+      "confidence": 0.08461985333333333,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "mvt",
+      "gate": 0.2,
+      "confidence": 0.08883408200000001,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "2mm",
+      "gate": 0.3,
+      "confidence": 0.08629014285714286,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "3mm",
+      "gate": 0.3,
+      "confidence": 0.08631951125,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "atax",
+      "gate": 0.3,
+      "confidence": 0.083906832,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "gemm",
+      "gate": 0.3,
+      "confidence": 0.08703479666666665,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "doitgen",
+      "gate": 0.3,
+      "confidence": 0.08438637,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "bicg",
+      "gate": 0.3,
+      "confidence": 0.081734574,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "gemver",
+      "gate": 0.3,
+      "confidence": 0.08461985333333333,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "mvt",
+      "gate": 0.3,
+      "confidence": 0.08883408200000001,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "2mm",
+      "gate": 0.9,
+      "confidence": 0.08629014285714286,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "3mm",
+      "gate": 0.9,
+      "confidence": 0.08631951125,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "atax",
+      "gate": 0.9,
+      "confidence": 0.083906832,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "gemm",
+      "gate": 0.9,
+      "confidence": 0.08703479666666665,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "doitgen",
+      "gate": 0.9,
+      "confidence": 0.08438637,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "bicg",
+      "gate": 0.9,
+      "confidence": 0.081734574,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "gemver",
+      "gate": 0.9,
+      "confidence": 0.08461985333333333,
+      "speedup": 1.0,
+      "success": false
+    },
+    {
+      "benchmark": "mvt",
+      "gate": 0.9,
+      "confidence": 0.08883408200000001,
+      "speedup": 1.0,
+      "success": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+build/
+__pycache__/
+*.onnx.data
+*.ptc
+*.tgz
+*int8.onnx

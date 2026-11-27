@@ -1,0 +1,96 @@
+﻿{
+  "selective_prediction_risk_coverage": [
+    {
+      "tau": 0.5,
+      "coverage_pct": 85.18518518518519,
+      "abstain_pct": 14.81481481481481,
+      "regressions": 0,
+      "geomean_speedup": 1.6265008701249566
+    },
+    {
+      "tau": 0.6,
+      "coverage_pct": 76.85185185185185,
+      "abstain_pct": 23.148148148148152,
+      "regressions": 0,
+      "geomean_speedup": 1.6211472116610282
+    },
+    {
+      "tau": 0.7,
+      "coverage_pct": 62.96296296296296,
+      "abstain_pct": 37.03703703703704,
+      "regressions": 0,
+      "geomean_speedup": 1.6105985023324438
+    },
+    {
+      "tau": 0.8,
+      "coverage_pct": 55.55555555555556,
+      "abstain_pct": 44.44444444444444,
+      "regressions": 0,
+      "geomean_speedup": 1.5915018820407487
+    },
+    {
+      "tau": 0.85,
+      "coverage_pct": 51.85185185185185,
+      "abstain_pct": 48.14814814814815,
+      "regressions": 0,
+      "geomean_speedup": 1.5793727868326348
+    },
+    {
+      "tau": 0.9,
+      "coverage_pct": 39.81481481481482,
+      "abstain_pct": 60.18518518518518,
+      "regressions": 0,
+      "geomean_speedup": 1.491481270180414
+    },
+    {
+      "tau": 0.95,
+      "coverage_pct": 9.25925925925926,
+      "abstain_pct": 90.74074074074073,
+      "regressions": 0,
+      "geomean_speedup": 1.0842914938866122
+    }
+  ],
+  "reliability_diagram": [
+    {
+      "bin": "[0.5, 0.6)",
+      "count": 108,
+      "mean_conf": 0.5502547249446019,
+      "empirical_prob": 0.3888888888888889,
+      "calibration_gap": 0.16136583605571303
+    },
+    {
+      "bin": "[0.6, 0.7)",
+      "count": 108,
+      "mean_conf": 0.6525054818359605,
+      "empirical_prob": 0.4444444444444444,
+      "calibration_gap": 0.20806103739151605
+    },
+    {
+      "bin": "[0.7, 0.8)",
+      "count": 108,
+      "mean_conf": 0.7527687187886056,
+      "empirical_prob": 0.5277777777777778,
+      "calibration_gap": 0.22499094101082784
+    },
+    {
+      "bin": "[0.8, 0.9)",
+      "count": 108,
+      "mean_conf": 0.8500997024853364,
+      "empirical_prob": 0.5648148148148148,
+      "calibration_gap": 0.2852848876705216
+    },
+    {
+      "bin": "[0.9, 1.0)",
+      "count": 108,
+      "mean_conf": 0.9500338165139633,
+      "empirical_prob": 0.6759259259259259,
+      "calibration_gap": 0.2741078905880374
+    }
+  ],
+  "latency_benchmark": {
+    "mean_latency_ms": 151.25321416977386,
+    "median_latency_ms": 150.59275499515934,
+    "p99_latency_ms": 161.72590804642823,
+    "passes_budget": false
+  }
+}

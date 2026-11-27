@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{End-to-End Performance Evaluation of Laya-RLCD versus Clang -O3 baseline.}
+\label{tab:main_speedup}
+\begin{tabular}{llrrrrrcc}
+\toprule
+\textbf{Benchmark} & \textbf{Category} & \textbf{-O3 Time (s)} & \textbf{RLCD Time (s)} & \textbf{Speedup} & \textbf{$\Delta$ IR} & \textbf{$\Delta$ Bin (\%)} & \textbf{Action} \\
+\midrule
+2mm & Linear Algebra & 0.01770 & 0.00542 & \textbf{3.266$\times$} & +1184 & +54.4\% & APPLIED \\
+3mm & Linear Algebra & 0.03713 & 0.00960 & \textbf{3.866$\times$} & +1569 & +54.4\% & APPLIED \\
+atax & Linear Algebra & 0.00043 & 0.00011 & \textbf{4.114$\times$} & +263 & +0.0\% & APPLIED \\
+gemm & Linear Algebra & 0.00241 & 0.00214 & \textbf{1.126$\times$} & +92 & +27.2\% & APPLIED \\
+doitgen & Linear Algebra & 0.00449 & 0.00196 & \textbf{2.298$\times$} & +1552 & +54.4\% & APPLIED \\
+bicg & Linear Algebra & 0.00073 & 0.00051 & \textbf{1.439$\times$} & +139 & +0.0\% & APPLIED \\
+gemver & Linear Algebra & 0.00053 & 0.00023 & \textbf{2.301$\times$} & +809 & +27.2\% & APPLIED \\
+mvt & Linear Algebra & 0.00043 & 0.00018 & \textbf{2.357$\times$} & +667 & +27.2\% & APPLIED \\
+\midrule
+\textbf{Geometric Mean} & & & & \textbf{2.386$\times$} & & & \textbf{Coverage: 100.0\%} \\
+\bottomrule
+\end{tabular}
+\end{table*}

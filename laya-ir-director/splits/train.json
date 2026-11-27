@@ -1,0 +1,23 @@
+﻿{
+  "description": "TRAINING KERNELS FOR RANKING DATASET AND HEAVY OPTIMIZATION RUNS",
+  "created_at": "2026-10-07T16:32:00Z",
+  "kernels": [
+    "linear-algebra/kernels/2mm",
+    "linear-algebra/kernels/doitgen",
+    "linear-algebra/kernels/bicg",
+    "linear-algebra/blas/gemver",
+    "linear-algebra/blas/gesummv",
+    "linear-algebra/blas/syrk",
+    "linear-algebra/blas/trmm",
+    "linear-algebra/solvers/durbin",
+    "linear-algebra/solvers/gramschmidt",
+    "linear-algebra/solvers/lu",
+    "linear-algebra/solvers/ludcmp",
+    "datamining/covariance",
+    "medley/floyd-warshall",
+    "medley/nussinov",
+    "stencils/adi",
+    "stencils/fdtd-2d",
+    "stencils/seidel-2d"
+  ]
+}
